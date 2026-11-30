@@ -1,21 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.114
+version: 0.8.116
 date: 2026-11-30
 host: 21 22
-commit: 7468edeb5b4dba609ed30350e963694f7f158211
-mac.version: 0.8.114
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.114/publix-0.8.114-mac.zip
-mac.sha512: 82578a4358a485adccb8eef8bc686e9bb488697e31710f05e97bf7b574ce8696cb9dfd99b7050fc933aa8c2562ece6844f873db58fb3bef836c4b968f4f3791b
-win.version: 0.8.114
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.114/publix-0.8.114-win.zip
-win.sha512: 6373884494b8dfb9239301a0e8cfb8aad2e8e8854b27631334c919d90a431bef34055bf565d2fd172003257b384c84461a15bb26b3958ba38578f6c02ba3ee8d
-mac.22.version: 0.8.114
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.114/publix-0.8.114-mac-id22.zip
-mac.22.sha512: 34e52c36e00c9ae5f2a8e9855665ab3a6879b64dbc41a49c33642dd27dd969cf1de193c28116ccb187861a436160f9b0f612a0fe02175db1b0777f99a654aa57
-win.22.version: 0.8.114
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.114/publix-0.8.114-win-id22.zip
-win.22.sha512: 0f920b789793bb492482461849c837d3a4c923c8ead845bd401bf4723788ffaea9cd12902c765f29aabf974c4c6f3d3b1084f63e4254836d884908a814474c96
+commit: dc0fe234da7b6c8da7935b484e02df896ca692e7
+mac.version: 0.8.116
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-mac.zip
+mac.sha512: cd2fb4e3f68139d840872b093a3fe286b24bfcb0e3a02c7f41fbdc87a5a1ae3fa7fa6b7a3a031b94ac5874605f5421cb0cefd7bc58883c7d6ba703482cfc7fc6
+win.version: 0.8.116
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-win.zip
+win.sha512: 762b7cf839e28f7622719ae4a1882da59dc6593ddfa49a0c1da4741853aab0101dff412385d3227f709f59f4ebb56476436317ad6cb07ec5ed43d7808f0b5463
+mac.22.version: 0.8.116
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-mac-id22.zip
+mac.22.sha512: c8d6252bf1a2eef99444df8734e144fdcc18b1f33237ca1af64cce859f1608a12fc32f67ae82d53341e34ff1cea50800091f9c07256e5504edefd842e270e2dd
+win.22.version: 0.8.116
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-win-id22.zip
+win.22.sha512: 7bc87558bc037768bd03ac8d0dbd610657609fa86c341a3a3cf20dc7e222d4f1d0724ee3e9e45902b7d0bfe0a547078ccb124d75cf23d5077b1b28eee12c3a8a
 notes:
-- Abgleich unterscheidet „Einzug bis hierhin“ und den Tabulator für rechte Ausrichtung. Im Befund steht der Name des jeweiligen Zeichens.
-- Nach dem Speichern von Suchen und Ersetzen prüft Abgleich platzierte Werte gegen die neuen Regeln.
+- Bei zentriertem Absatzformat richtet PubliX automatische Zahlenbereiche in der Spalte an der Mitte des Trennzeichens aus. Die Tabellenberechnung berücksichtigt den Platz links und rechts davon.
+- Kann PubliX die gemeinsame Trennzeichenposition nicht setzen, stellt es die Absatzausrichtung der Vorlage wieder her.
