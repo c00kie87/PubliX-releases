@@ -1,23 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.108
-date: 2026-11-27
+version: 0.8.109
+date: 2026-11-30
 host: 21 22
-commit: 41a6ce1037fa63cd2b56d29f832f65c274bba22c
-mac.version: 0.8.108
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.108/publix-0.8.108-mac.zip
-mac.sha512: e07a2bdf04b7488c2f7b41966a50ab24d5dbb7988658d1aa5d5ee85c033e22cbe08c13b08b30a25589486324ecb70e845a987c0bdf9db9f0c536f4bf295ae049
-win.version: 0.8.108
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.108/publix-0.8.108-win.zip
-win.sha512: 0a84734761b28a26c45d97e46156ce1fe3ade856a16a860dd1a61f2ee53185ab67a4ea50bbe309c5f74deee5621a9ec33ff089436a2d9ee88edede5a5ef2f63a
-mac.22.version: 0.8.108
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.108/publix-0.8.108-mac-id22.zip
-mac.22.sha512: d7872d1ad027d132897a71f4443fb6c74923106079b1e4300fe2b395ec71ebc6db5b8857aed748ffae351929f219de5fba60fa7f14baba5af6c0518424a60463
-win.22.version: 0.8.108
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.108/publix-0.8.108-win-id22.zip
-win.22.sha512: b6cae33c2d9aabf898f9ae0a250f3c54c2f2fa3eb4fced942962480984a0df1287836e4a749e5a1e35f1ad8daa200c7f9c362abb3fa283688d97d94d151f0463
+commit: 508fc28cc810f4d4596a6ebcb69bd420fe1d53b2
+mac.version: 0.8.109
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-mac.zip
+mac.sha512: 96ad7231bcdbfe7079437c88b57bc1ff4ea278823cf9be432484faab54e9369aa792267bb9ea870c3104ed0bc138c10a7d76acef3f7a0228c2cc39036ec2dc75
+win.version: 0.8.109
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-win.zip
+win.sha512: 0b4d672cc56cdcdf4374d4e5585cbeb8c29bb011381e33ab2cdf1b932fcae49d7dcabcd18753ebd0c057712931a5cb03214dbd092cddfea4152d77f272b3016a
+mac.22.version: 0.8.109
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-mac-id22.zip
+mac.22.sha512: 3916639923d0cb701f016e02e17b01741d23afd7eb7ebf930ec23da4e24c13c247f668c1811762d2393bd2f9bdffee1d0ec967cd5c582978533295df6a7eea32
+win.22.version: 0.8.109
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-win-id22.zip
+win.22.sha512: d0bf007f11131d639c94481cedc9bc1e928400c7820bf779c13414535c1802942e9b0288931e572c7481331eb293849480eb6b60f0be0b926d5ecda5f5c96b05
 notes:
-- Mehrspaltig: Neue Template-Einstellung „Breite bei mehrspaltig“. Wird ein Textrahmen mehrspaltig, nimmt er genau diese Breite an, zum Beispiel ab 60 mm Höhe zwei Spalten mit 4 mm Steg und 183 mm statt 89,5 mm Breite. Rahmen im Weg wie Piktogramme oder Bilder bekommen Textumfluss. Die Breite bestimmt das Template, nicht PubliX.
-- Skripte nach der Ausgabe: In der Ausgaberegel unter Vorgaben lassen sich eigene InDesign-Skripte eintragen oder mit „Wählen …“ anhängen. Sie laufen nach jeder erfolgreichen Ausgabe nacheinander, jedes als eigener Rückgängig-Schritt. Ergebnis und Fehler stehen im Abschlussbericht.
-- Gemerkte Eigenschaften: „Eigenschaften für diesen Wert merken“ und „… entfernen“ stehen jetzt im Rechtsklick-Menü eines Objekts statt im Palettenmenü „Automatisieren“. Neu ist eine Übersicht aller gemerkten Werte als Tabelle, in der man einzelne Einträge entfernen kann.
-signature: d38b122fa9804cab8d5d0730079e375a5aa10b12f28282e59c04c53987bfb485a6ad2e2c2112c327980ff2ac26df16abb4fc7e691fc7e6c191c059ad6df1d102
+- In der Palette „Produktversionen“ entscheidet „Produktversionen beim Ziehen verwenden“, ob beim Ablegen eine gespeicherte Version eingesetzt oder das Produkt aus aktuellen Quelldaten neu aufgebaut wird. Die Automatisierung hat weiterhin ihre eigenen Einstellungen.
+signature: 0beb83b81e41d4f18a5e3467a012e828d039779846dab6c795d9ad0a33a14f487c5cfba332bb3955ff791e46702f9acbbbbf81b93c008dc65b7cb6fb5ebbec06
