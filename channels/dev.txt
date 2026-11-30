@@ -1,20 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.109
+version: 0.8.110
 date: 2026-11-30
 host: 21 22
-commit: 508fc28cc810f4d4596a6ebcb69bd420fe1d53b2
-mac.version: 0.8.109
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-mac.zip
-mac.sha512: 96ad7231bcdbfe7079437c88b57bc1ff4ea278823cf9be432484faab54e9369aa792267bb9ea870c3104ed0bc138c10a7d76acef3f7a0228c2cc39036ec2dc75
-win.version: 0.8.109
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-win.zip
-win.sha512: 0b4d672cc56cdcdf4374d4e5585cbeb8c29bb011381e33ab2cdf1b932fcae49d7dcabcd18753ebd0c057712931a5cb03214dbd092cddfea4152d77f272b3016a
-mac.22.version: 0.8.109
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-mac-id22.zip
-mac.22.sha512: 3916639923d0cb701f016e02e17b01741d23afd7eb7ebf930ec23da4e24c13c247f668c1811762d2393bd2f9bdffee1d0ec967cd5c582978533295df6a7eea32
-win.22.version: 0.8.109
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.109/publix-0.8.109-win-id22.zip
-win.22.sha512: d0bf007f11131d639c94481cedc9bc1e928400c7820bf779c13414535c1802942e9b0288931e572c7481331eb293849480eb6b60f0be0b926d5ecda5f5c96b05
+commit: f5454e709a6ca586f4b095467402875807ddead3
+mac.version: 0.8.110
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-mac.zip
+mac.sha512: 5a85dd0358447ebf780664536ba75915bebeb919bf07cc743ff192263da4e013845084598aa52786ad6349b8ddc3541dbf2b5874e56749a136bb77985627b6ba
+win.version: 0.8.110
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-win.zip
+win.sha512: 06e5935940fc7577da890b5d3a117d8dd4df29947fafd244a23604119147c35690ceda4d563eb1b11bb614accdaa573d1d5f40362c1827da1308a38fc3eabe6b
+mac.22.version: 0.8.110
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-mac-id22.zip
+mac.22.sha512: 314fd02cba01ed1d8e25fb19e80aaec984d1b0a26822645af0e485015fe8c0c36317c0ee5be40246035d22c0bf54a61cc68be6dec22e8fcd9fb78c86eb04d364
+win.22.version: 0.8.110
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-win-id22.zip
+win.22.sha512: 2a029ebb55074aa7af31fd40c44fea1519dd050f7e09912a7f9c95699ab4cda9a5de5586ed1c8817429b96aa8de176c1888d3a1637fcce9f4484352147d14eba
 notes:
-- In der Palette „Produktversionen“ entscheidet „Produktversionen beim Ziehen verwenden“, ob beim Ablegen eine gespeicherte Version eingesetzt oder das Produkt aus aktuellen Quelldaten neu aufgebaut wird. Die Automatisierung hat weiterhin ihre eigenen Einstellungen.
+- Ausgegebene Zellverbindungen lassen sich über PubliX, Tabelle im Kontextmenü für die Auswahl oder das gesamte Dokument aufheben oder nachträglich anwenden. Neue Verbindungen speichern die ursprünglichen Zellwerte und Feldbezüge.
+- Im Dialog „Automatisieren“ lässt sich unter „Seitenaufbau“ die Ausführung definierter Zellverbindungen je Vorgabe ein- oder ausschalten.
