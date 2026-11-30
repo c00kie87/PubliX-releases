@@ -1,21 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.117
+version: 0.8.118
 date: 2026-11-30
 host: 21 22
-commit: e8139ecb135952ded79e5c61ab69086a4fd816d8
-mac.version: 0.8.117
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-mac.zip
-mac.sha512: f924f26df6d269edd32209fa462ca6ad408a2ec5ca24b6829e3edf1671e7850539c30bf94716495822130af975766a40b0be2af51be5c084e31c4ed4ef87fa2d
-win.version: 0.8.117
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-win.zip
-win.sha512: cef52b67b5dfbbd3dad5d1acfc90abfc2930745d7bb6112a6bc1641c026c5dcb2897e287177cc993a65794f207969bd198f91ade37204eb64f8452b8df876bfb
-mac.22.version: 0.8.117
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-mac-id22.zip
-mac.22.sha512: a408177d033077dbd68766ac73b1fd01baa60ba706a870e34ba455a07420601506670af84016f76e888965ab115bdf14063473de2552ac2ffa620c6c26dc9c05
-win.22.version: 0.8.117
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-win-id22.zip
-win.22.sha512: 43e70091ece0c12e69f5b4d13ee39e4e333e1f80682c8be821179b13c94d3c43e639c3485482727748f09fc35cd13a63a34efe49b4f9c6b5f1ed43d79a7c809a
+commit: 180e7c2fe268589defd83cb7352ff25b4912a482
+mac.version: 0.8.118
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.118/publix-0.8.118-mac.zip
+mac.sha512: b7de4e91fac93f80befa9bc5f7f9e4693d7888a68435b30e16d37ddea98cc2dd338d73ceaa01a080f4a006eac358ed947ad173a2b97526ff6968cea10df12962
+win.version: 0.8.118
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.118/publix-0.8.118-win.zip
+win.sha512: 5555d315f265f2597bf6d3b34b11273041c46333b4a0e78b934d54f8654871521df2b39a2c1e9cd96dd0be1d3ce02e2c16bdc534ef7a5553a4a9309145f1d9bd
+mac.22.version: 0.8.118
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.118/publix-0.8.118-mac-id22.zip
+mac.22.sha512: 333fe9e449bfa451394dcff48f18f9197f3a479722dc2a44da0e2f9a5afafabe59cbfddc14daec041fc59f3cda1d80d0f6983287e96649b4a78a952233b33d78
+win.22.version: 0.8.118
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.118/publix-0.8.118-win-id22.zip
+win.22.sha512: c2a2fda02d7eb7b0523b0f3609a8fb91e1d30e5d5d14ec1560d00f39fc8cee6726193bdff3b7b192b446490e4ddd92a565e21ebf2a6101408a2f66cab3c8c966
 notes:
-- Produktversionen haben eigene Vorgaben für Automatisierung, Ziehen und geänderte Quelldaten. PubliX sucht passende Versionen anhand der ursprünglichen Vorlage und des Datensatzes.
-- Beim selektiven Aktualisieren übernimmt PubliX nur gebundene Werte, die sich seit der gespeicherten Ausgabe geändert haben. Die Gestaltung der Produktversion bleibt erhalten.
+- Beim Ziehen aus Templates prüft PubliX die gespeicherte Produktversion vor dem Neuaufbau. Die Vorgabe der Produktversion steuert das Einsetzen und den Umgang mit geänderten Quelldaten.
+- Feldoptionen unterstützen bedingte Ausrichtungen. Ganze Zahlen können rechts stehen, während Bereiche im selben Feld weiterhin am Trennzeichen ausgerichtet werden.
+- Im PubliX-Kontextmenü lassen sich PubliX-Bindungen und bekannte Altetiketten der Auswahl entfernen. Der Befehl erfasst auch verkettete Textrahmen und ist rückgängig machbar.
