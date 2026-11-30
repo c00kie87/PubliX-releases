@@ -1,22 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.116
+version: 0.8.117
 date: 2026-11-30
 host: 21 22
-commit: dc0fe234da7b6c8da7935b484e02df896ca692e7
-mac.version: 0.8.116
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-mac.zip
-mac.sha512: cd2fb4e3f68139d840872b093a3fe286b24bfcb0e3a02c7f41fbdc87a5a1ae3fa7fa6b7a3a031b94ac5874605f5421cb0cefd7bc58883c7d6ba703482cfc7fc6
-win.version: 0.8.116
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-win.zip
-win.sha512: 762b7cf839e28f7622719ae4a1882da59dc6593ddfa49a0c1da4741853aab0101dff412385d3227f709f59f4ebb56476436317ad6cb07ec5ed43d7808f0b5463
-mac.22.version: 0.8.116
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-mac-id22.zip
-mac.22.sha512: c8d6252bf1a2eef99444df8734e144fdcc18b1f33237ca1af64cce859f1608a12fc32f67ae82d53341e34ff1cea50800091f9c07256e5504edefd842e270e2dd
-win.22.version: 0.8.116
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.116/publix-0.8.116-win-id22.zip
-win.22.sha512: 7bc87558bc037768bd03ac8d0dbd610657609fa86c341a3a3cf20dc7e222d4f1d0724ee3e9e45902b7d0bfe0a547078ccb124d75cf23d5077b1b28eee12c3a8a
+commit: e8139ecb135952ded79e5c61ab69086a4fd816d8
+mac.version: 0.8.117
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-mac.zip
+mac.sha512: f924f26df6d269edd32209fa462ca6ad408a2ec5ca24b6829e3edf1671e7850539c30bf94716495822130af975766a40b0be2af51be5c084e31c4ed4ef87fa2d
+win.version: 0.8.117
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-win.zip
+win.sha512: cef52b67b5dfbbd3dad5d1acfc90abfc2930745d7bb6112a6bc1641c026c5dcb2897e287177cc993a65794f207969bd198f91ade37204eb64f8452b8df876bfb
+mac.22.version: 0.8.117
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-mac-id22.zip
+mac.22.sha512: a408177d033077dbd68766ac73b1fd01baa60ba706a870e34ba455a07420601506670af84016f76e888965ab115bdf14063473de2552ac2ffa620c6c26dc9c05
+win.22.version: 0.8.117
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.117/publix-0.8.117-win-id22.zip
+win.22.sha512: 43e70091ece0c12e69f5b4d13ee39e4e333e1f80682c8be821179b13c94d3c43e639c3485482727748f09fc35cd13a63a34efe49b4f9c6b5f1ed43d79a7c809a
 notes:
-- Bei zentriertem Absatzformat richtet PubliX automatische Zahlenbereiche in der Spalte an der Mitte des Trennzeichens aus. Die Tabellenberechnung berücksichtigt den Platz links und rechts davon.
-- Kann PubliX die gemeinsame Trennzeichenposition nicht setzen, stellt es die Absatzausrichtung der Vorlage wieder her.
-signature: a0b7e371885042c13c8a49c5fc94c5ce767d01ee9d8a6c95aa45cd9fa0531bf2b5d20e2ea3fcc6c32382074e62a49722335e260b56be4dc860cde992de834706
+- Produktversionen haben eigene Vorgaben für Automatisierung, Ziehen und geänderte Quelldaten. PubliX sucht passende Versionen anhand der ursprünglichen Vorlage und des Datensatzes.
+- Beim selektiven Aktualisieren übernimmt PubliX nur gebundene Werte, die sich seit der gespeicherten Ausgabe geändert haben. Die Gestaltung der Produktversion bleibt erhalten.
+signature: 1c3691f377b239305bf6f09d378a0d3e56379b705025a083caa53caceeb62674ff06407cf351ec7fba30c390b80fe9649f9c961b728926ae9201c1343ad6c608
