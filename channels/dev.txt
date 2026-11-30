@@ -1,21 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.110
+version: 0.8.111
 date: 2026-11-30
 host: 21 22
-commit: f5454e709a6ca586f4b095467402875807ddead3
-mac.version: 0.8.110
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-mac.zip
-mac.sha512: 5a85dd0358447ebf780664536ba75915bebeb919bf07cc743ff192263da4e013845084598aa52786ad6349b8ddc3541dbf2b5874e56749a136bb77985627b6ba
-win.version: 0.8.110
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-win.zip
-win.sha512: 06e5935940fc7577da890b5d3a117d8dd4df29947fafd244a23604119147c35690ceda4d563eb1b11bb614accdaa573d1d5f40362c1827da1308a38fc3eabe6b
-mac.22.version: 0.8.110
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-mac-id22.zip
-mac.22.sha512: 314fd02cba01ed1d8e25fb19e80aaec984d1b0a26822645af0e485015fe8c0c36317c0ee5be40246035d22c0bf54a61cc68be6dec22e8fcd9fb78c86eb04d364
-win.22.version: 0.8.110
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.110/publix-0.8.110-win-id22.zip
-win.22.sha512: 2a029ebb55074aa7af31fd40c44fea1519dd050f7e09912a7f9c95699ab4cda9a5de5586ed1c8817429b96aa8de176c1888d3a1637fcce9f4484352147d14eba
+commit: e752dd814e85794da664a2e90a8bbce3e4840942
+mac.version: 0.8.111
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.111/publix-0.8.111-mac.zip
+mac.sha512: 8abeacfe102b755d88d2acb1cfe732ec898fb5f7fdaeab86d8e3df24e51d36e4807fdb03d8410ce33d3543d15f5fdbfbd79408f381e9bbe9223c1b0c5d0f5ae0
+win.version: 0.8.111
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.111/publix-0.8.111-win.zip
+win.sha512: 1762b823dbf84c2e9badfd1bcf5e3f03c76c31f60d8e0e0cec127b7032fe03bdc87097a16bacb8d41ab3c15d1262f3de8054ad2722c55f35c7fe10ad1bdc317a
+mac.22.version: 0.8.111
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.111/publix-0.8.111-mac-id22.zip
+mac.22.sha512: 407b033495f702d1561a7ef0f42318d19312878f0e8763da185c4538e4e087e1682a43529e7c9d1fe678b5d79edd9ecf3c25244b3998602fddb62cc0f6642fc9
+win.22.version: 0.8.111
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.111/publix-0.8.111-win-id22.zip
+win.22.sha512: 0d69e533371fa21708bceeaa83b36494c6712f20c468b9cd34dcd12bc6dae56762e35cd43797d2791ce2d5738c28b5126916d0b3f98d2da1df9034004692d0e6
 notes:
-- Ausgegebene Zellverbindungen lassen sich über PubliX, Tabelle im Kontextmenü für die Auswahl oder das gesamte Dokument aufheben oder nachträglich anwenden. Neue Verbindungen speichern die ursprünglichen Zellwerte und Feldbezüge.
-- Im Dialog „Automatisieren“ lässt sich unter „Seitenaufbau“ die Ausführung definierter Zellverbindungen je Vorgabe ein- oder ausschalten.
+- Feldoptionen haben einen Bereich „Ausrichtung“. Preise können am Dezimalzeichen und Zahlenbereiche am Trennzeichen ausgerichtet werden. Die beiden Seiten eines Zahlenbereichs können eigene Zahlenformate erhalten.
+- Links, mittig und rechts überschreiben die Ausrichtung der Vorlage für das jeweilige Feld. PubliX speichert dafür eine wiederverwendbare Variante des Absatzformats.
