@@ -1,22 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.112
+version: 0.8.113
 date: 2026-11-30
 host: 21 22
-commit: 2d640664a68bc3c15f64e0ffef1c2e56a472e0b3
-mac.version: 0.8.112
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.112/publix-0.8.112-mac.zip
-mac.sha512: c5dd105faac519fda910160a4f49d192d5a87768296e303734a6544b8db3f844f6f35aaf659d9147630eda569e778ee0b59f6fe58d3ac6c43c22523ee29c9400
-win.version: 0.8.112
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.112/publix-0.8.112-win.zip
-win.sha512: 59a4364bdfbbc2135bd3e5f2425a51f2cdd0894fb027b434373829873e1f40cf925354cef3109ffbe456b6079957dac560cd3d9554ca562e46470fba6b30bd29
-mac.22.version: 0.8.112
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.112/publix-0.8.112-mac-id22.zip
-mac.22.sha512: 6ae8652ad2234ec541f2b157918f5e072ec9f2835e08c2cce39df2bb54366437da0113b1e4b4ae1390dd7dd9dbba044a78e7d3dbf57f809d1032e65b2737131d
-win.22.version: 0.8.112
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.112/publix-0.8.112-win-id22.zip
-win.22.sha512: 26cb6f3eae10a0fa7e021f10331b62bd98a77498f5edb12115d0ed9779ad850f99313940397ec13cb1254bd27f1462951b63b4631ce97984b592f1aba8bd474e
+commit: dc31bc1ab514e44e76cd1d2cf9afb0aa33649e85
+mac.version: 0.8.113
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.113/publix-0.8.113-mac.zip
+mac.sha512: 8823177372e185e36cb5226a3cd398a4484de9f211ab1c5da0ba9c6cf7bb97669b12085fe05c2886c38994105bb983a04dd4837d06735682381612eb09ef3a99
+win.version: 0.8.113
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.113/publix-0.8.113-win.zip
+win.sha512: f36f7e5fea7ec9c7809665b4475e36a7e9bc924cb0b0d3b8e5336d63957ea49429cc5b642329062e9e1a5a1bff7625e4caf02aa24b243c2f542f64e0798424bb
+mac.22.version: 0.8.113
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.113/publix-0.8.113-mac-id22.zip
+mac.22.sha512: a20c07de79baa3f924b5158ead547b1a6477881af9303bfa268b0daa1f8bfa5127c91b00860cafd7a8078056ea6f247c6ee77134df97535fcd3d9689a906ae17
+win.22.version: 0.8.113
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.113/publix-0.8.113-win-id22.zip
+win.22.sha512: 49f3248164c38fd77d3754d170904e6bcb5e59b55a0eb7bc0c245f6a12940737a670fb0763ce8a97f091ec0933c4dab727acccef25e6f8ad57f625b03455994a
 notes:
-- Zahlenblöcke behalten die äußere Ausrichtung des Absatzformats. Zentrierte Zahlenblöcke werden nach dem Spaltenausgleich anhand der endgültigen Zellbreite positioniert.
-- Zahlenbereiche unterstützen mehrere Formate pro Datenfeld. Beispiel: Strich mit ##0 und ##0, x mit ##0 und #####0 und Ausgabe als ×.
-signature: d9e6377d48e7fd8c0c25f6beeaeda5937e9a578e5b0e0d88fb88489ddc3bce996c52114f764f096aa3647b9cdea023190c7e12c143034f84b5f1f72874129d02
+- Zahlenbereiche in den Feldoptionen haben eine Regelliste. Parameter getrennt eingeben, mit + übernehmen und mit − die markierte Regel löschen. PubliX übernimmt vorhandene Bereichsregeln.
+- Geschützte und typografische Leerzeichen erscheinen in der Datenquellenpalette als Abstand. Der Feldwert und der Satz in InDesign behalten das Originalzeichen.
+signature: d77582c1b1b160e7ea4c62ffd716d14219872374d01d8a787ce5443c2aa56b81a4cdcad87282284bbde4da4d037fa26acc69367419186e51724cc583bb1e760a
