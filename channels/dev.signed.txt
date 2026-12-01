@@ -1,22 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.120
+version: 0.8.121
 date: 2026-12-01
 host: 21 22
-commit: 66e65b0d6676e661d4dbf18ed8562fd543c9e4d8
-mac.version: 0.8.120
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.120/publix-0.8.120-mac.zip
-mac.sha512: 90aa1febcfcb7e102679a179b692b9f37dba9bae1fec0fa8299ef62a2d25d3ed407f5b171fe5e70a115a279100b01d6294e8ba16254f1bfd97b1378b9d3649d8
-win.version: 0.8.120
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.120/publix-0.8.120-win.zip
-win.sha512: 063bd311073073cb839a60fd0a702bbc405ca3b140f5425de5e5b8cdfe8ba9eebf6fab85af9d5472f29bde1d38befb998cacac8f396038a535bb9851b544a33f
-mac.22.version: 0.8.120
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.120/publix-0.8.120-mac-id22.zip
-mac.22.sha512: 9fba3f66b140b1f5db98acc4003777d3a7920eba50d622958298a802027ab9fea18c5d29dfced0b76b5123962396988b111a7d9cb5576a0e816a284c2870e781
-win.22.version: 0.8.120
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.120/publix-0.8.120-win-id22.zip
-win.22.sha512: 09c9ae6d2118599a20190b801a75b3c647c9bbf02332d068c9f8839174e48b46fabd743543410f83956d9e5ed6cb500c90f189da5080a19221422f79f625582d
+commit: 58f42e795c26fdf4599a992bece20a0ade2cdb89
+mac.version: 0.8.121
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.121/publix-0.8.121-mac.zip
+mac.sha512: 0ebb6dfd48ba29f4df372729784f230e3a9972305ca5686640c66b716e0e4d74da14953cd4b8fba3fb311863ac0fda6755b139b10ba08db33c731ca92728f025
+win.version: 0.8.121
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.121/publix-0.8.121-win.zip
+win.sha512: 10fa5dcbcbd79561654a88c40a56d47b8eb40fe8fcd4648667d38a80e87db8a352561df1098e66be36f98a93f3d51bcf929e22724d2971235ae79731f6c0da3a
+mac.22.version: 0.8.121
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.121/publix-0.8.121-mac-id22.zip
+mac.22.sha512: b448ad3c52b7ecb2ebbb4ac6ca46a53cc8796b8d4a406405e71bc0746db46a7cf5c926de8ae6de35a57047da9f24574f74b82ddafed5d4aa6279c0cd38804633
+win.22.version: 0.8.121
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.121/publix-0.8.121-win-id22.zip
+win.22.sha512: 82dee2e605cdd83ad71e6ae700865f3e0816a1d3482a560eaf6e83fc9c756776a019bca12b5682a14316556ceb7eca63db174b60b0b086c41d8b5109b5f90646
 notes:
-- Der Seitenfluss kann nummerierte Produktplätze auf vorhandenen Dokumentseiten direkt mit Datensätzen oder Gruppen befüllen.
-- Datenquelle und Produktvorschau unterstützen das Ziehen auf einen Produktplatz. Mit Alt-Ziehen lassen sich zwei belegte Plätze im Dokument tauschen.
-signature: c2a22473016cf1b2d5f5205a886609653cd40b248f63175a70217ebf9d7142691ad819300aaecf3c545766ae9cdf984813df1260269bf9a924a3581b18ac8b01
+- Produktplatz festlegen erkennt einzelne Bildrahmen direkt in der InDesign-Auswahl. PubliX prüft die Dokumentseite und speichert die Platznummer am Rahmen oder an der Gruppe.
+- Die Produktvorschau ist in der Fensterpalette registriert. Die Ausgangsrahmen werden über InDesigns native Sichtbarkeitsbefehle ein- und ausgeblendet.
+signature: b0e415d42afaf83aa05a2a4ba5dbb1159d022947dc5b65a0a5b5678eb619a869cf1d47df41c13ac3b41b52ba9c18ad447f16a36ff5a9c64dd3db4bcd73260f04
