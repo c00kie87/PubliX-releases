@@ -1,22 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.126
+version: 0.8.127
 date: 2026-12-03
 host: 21 22
-commit: b8fc6dcd808ce2a6a103e5b314a505bcbffdd94d
-mac.version: 0.8.126
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-mac.zip
-mac.sha512: 44ffc72974848475b0149c88dc9483edc7b2d8f3fea70e863530d2b4d3888afe84d7bde4a9a7aa24d1328db4eecd73c32673b505c59922a9b1b32f3ecd923b90
-win.version: 0.8.126
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-win.zip
-win.sha512: bee4f31727c9cefb70a2ef2669f2432dd7b882dab412d4f448807a854888890d538cbaefe47020fd17ba002a0e5deac53a27311a640a1cd9d00af5127fcf6555
-mac.22.version: 0.8.126
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-mac-id22.zip
-mac.22.sha512: 9b6b79f44d5cefae9ad857ae687c5b6c6ed5173ea6dab62ddb79266d66783e587464babc9dae9603b3529a097fe2dc9b5e21c1bdadb59aa47b65d225ef615d47
-win.22.version: 0.8.126
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-win-id22.zip
-win.22.sha512: 4674cae19b8713d3489f30a3202caa3163eafc6a40a6b085693043c6442e4a5c10e3c5e5faf31b1844669abce3d8a26c25e3a57a2f9367d91eafa16ac33f14be
+commit: bfcd42251f0569e11711e30b0d8d20ccd88ce7da
+mac.version: 0.8.127
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.127/publix-0.8.127-mac.zip
+mac.sha512: c0ea07c43fd3e85efb5c37f01709f35bef59b9beef32b8efc647d838c86ad91d0e25c1589979ee1944583113430092a2b319a009c7eae3f9b73697cedae1534c
+win.version: 0.8.127
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.127/publix-0.8.127-win.zip
+win.sha512: 7a9f21412e668acf8927e546984e1154578a835ac56417b9ee35cbe0a4d181bb18af7f3e5a6950fad974ddcdefd4efc3100e9fec4833fd72bbc6709424c1b8db
+mac.22.version: 0.8.127
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.127/publix-0.8.127-mac-id22.zip
+mac.22.sha512: 91e22eca2d653155227c3be74d82e8a01c4c19011aeee9f765f012bf703915f2ac17a24151daccd572ac21474423c1d4d01050205bbc0099adb0862df402a852
+win.22.version: 0.8.127
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.127/publix-0.8.127-win-id22.zip
+win.22.sha512: 9a8078bfe25d337253ac171f7bd2b6b36234006c11508fec14cb0ab362dc64190e5a572f24db58b9a7cf7086b419b292a5e98ed59b8f8174e04e8786b6548a89
 notes:
-- Laufzeit: Die Feldausrichtung (Zahlenblöcke, Formatvarianten) zeichnet ihre Textänderungen nicht mehr einzeln für Rückgängig auf. Die ganze Ausgabe ist ohnehin ein Rückgängig-Schritt; die Einzelaufzeichnung machte unter Windows jeden weiteren Aufruf langsamer und verlängerte auch den Nachlauf.
-- Die Layoutansicht bleibt während der Ausgabe verborgen: Wird sie zwischendurch sichtbar, blendet PubliX sie beim nächsten Seitenabschluss wieder aus. Das Protokoll hält fest, ob und warum sie ausgeblendet wurde.
-signature: 5b9141461ab968047aaa97e2807e3d91cbbd6021e436a4e0e6af539f8da5aef000652346bc9d60d12e75a8e99322c2e8bee7ccfb5e71134e638602a0d6e33c0c
+- Laufzeit: Bilddateien werden je Ausgabe nur noch einmal auf der Platte gesucht (auch fehlende). Bisher wurde jedes Bild bei jedem Datensatz neu gesucht.
+- Bei abgebrochener Ausgabe schreibt PubliX die Zeitaufschlüsselung ins Protokoll („Laufzeit bis Abbruch“).
+- Nach einem Abbruch richtet PubliX keine Felder mehr aus (vermeidet die Meldung „Objekt existiert nicht mehr“).
+signature: c678b918567b04eb3c8977b256c7cf73c312acd3d5df26bb378d4d32f7d0451fbe42716927f536e325c3322d4ed43ec86eb7cd1b87aa5e15f5501355545edf00
