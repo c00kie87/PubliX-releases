@@ -1,21 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.122
+version: 0.8.123
 date: 2026-12-03
 host: 21 22
-commit: 5398c9b6db25e6ca6f5d46591e2772761e2f593e
-mac.version: 0.8.122
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.122/publix-0.8.122-mac.zip
-mac.sha512: cca4348771ee0a7e57d890d0a9d5f93a87eda8e9c48e28e50a543c5a77b4e86658bf5018d4e77d254f3b542c9dbdd5f931c7e4b3e5d3669bb78b72c23ae8f91d
-win.version: 0.8.122
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.122/publix-0.8.122-win.zip
-win.sha512: 4f79091320506894d328e6fe9d5854f630b36d7a940fbe8e3e72254d8b361dc2ca2da1b7d63aa4ff821e7790f7ac6d5de66476f3c4cda9c393b2bf07db577e09
-mac.22.version: 0.8.122
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.122/publix-0.8.122-mac-id22.zip
-mac.22.sha512: 2a9b1b131734aa9091a0297bd4edb91a0bed438ccfcca74cc0cb3ae1904024bffe5937b68968c82bef46092c1c2d40bde6502a15a70cd6321115b9a6d2fa5901
-win.22.version: 0.8.122
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.122/publix-0.8.122-win-id22.zip
-win.22.sha512: 597b84a4e1b75be3504f1d50333a9eb0f52c9329b12b40b3fc5f6bab5097b542377118985a28509a98fce6e78bf076a6d742195afb9e4e5120317ada575cdaac
+commit: 2f384c73a9274a64a3af9c76a2ad67c0664a1e25
+mac.version: 0.8.123
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.123/publix-0.8.123-mac.zip
+mac.sha512: f00e4af3aaaea1600552a3bb83e2b7ba380d5a971f8af65a3e97ee32457b243c4cc9292f4d8b0345ba53ea0a3ddf3ee7726a2b96d2c24045743c2ab3d18f348c
+win.version: 0.8.123
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.123/publix-0.8.123-win.zip
+win.sha512: ff0f87aadbd7c977e986b2ecf7a753e41fc9fa4803d5dd90b6c90f14d92735642a446bf7ca55f6aaf144e5784b3c47a54ccb6dac4e61dd1a7caafad954163aab
+mac.22.version: 0.8.123
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.123/publix-0.8.123-mac-id22.zip
+mac.22.sha512: bd16181c2c1c8143d8aca0554b8f57ae24f5a6b0beff686b0575b68b90a7716ec3fd3925d7bbda048ccbaa148418958263897547d4454ca388dd1541f61fdf4d
+win.22.version: 0.8.123
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.123/publix-0.8.123-win-id22.zip
+win.22.sha512: 742acc8d8f36936ebb2d89acb03fd06244662457240a91b9a0a0ef4e88c7dd3ceca1eec652e1dc005478dd85295b59efc5b934698de881979e26cc4b67d229b3
 notes:
-- Laufzeit: Die Ausrichtung der Datenfelder in Tabellen liest die Absatzformate nur noch bei Bedarf. Der zweite Durchlauf entfällt bei Tabellen ohne ausgerichtete Felder.
-- Protokoll: Die Feldausrichtung wird je Tabelle gemessen. Jeder Seitenabschluss nennt die bisherige Laufzeit. Am Ende einer Ausgabe stehen Seiten, Formate und XML-Feldelemente des Dokuments im Protokoll.
+- Laufzeit: Die Ausrichtung der Datenfelder sucht ihre Felder nur noch im jeweiligen Textabschnitt statt je Tabellenzelle im ganzen Dokument. Unter Windows kostete das bisher etwa 0,6 Sekunden je Zelle, mit wachsendem Dokument mehr.
+- Neu im Menü Fenster › PubliX: „Diagnose senden …“ lädt Protokoll, Laufzeiten, Einstellungen und eine Prüfung des Update-Kanals in einen wählbaren Ordner, z. B. einen Netzwerkordner. Der Ordner wird gemerkt.
