@@ -1,20 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.125
+version: 0.8.126
 date: 2026-12-03
 host: 21 22
-commit: 023277520f37ec686d394472f410854fd4323584
-mac.version: 0.8.125
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.125/publix-0.8.125-mac.zip
-mac.sha512: 2fbb18475a5f4f22979e179dc4aa5b13461e7295ba75b7e238ec066b5626c3064039d8c472c074ca59cb65ec1c1e165911dfa448941766db979dda686510e3bf
-win.version: 0.8.125
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.125/publix-0.8.125-win.zip
-win.sha512: ac55caacb72c8e0231e9812655506a4dcf0c5a014852f08ff16d373b56cf4c275a8533d1953f7c25f1f132af05ba229509d7e5ac47efecc191bcbe592e4bb7f3
-mac.22.version: 0.8.125
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.125/publix-0.8.125-mac-id22.zip
-mac.22.sha512: 2c7d654c27112210a7e4df0076705a069643601c069441676a5e148d4d61b831b1c0386743f94f8840eca91779f07188c116653731f724471b158226d9115427
-win.22.version: 0.8.125
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.125/publix-0.8.125-win-id22.zip
-win.22.sha512: 02ce0ae3cf0147e2cc3d437386818e23c1757bf3c0a2c39db4e8678c61d01f98b30cb8db6ed4d656267bd96c299ea85d048f6f2ec68325433634c89cf7b646c7
+commit: b8fc6dcd808ce2a6a103e5b314a505bcbffdd94d
+mac.version: 0.8.126
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-mac.zip
+mac.sha512: 44ffc72974848475b0149c88dc9483edc7b2d8f3fea70e863530d2b4d3888afe84d7bde4a9a7aa24d1328db4eecd73c32673b505c59922a9b1b32f3ecd923b90
+win.version: 0.8.126
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-win.zip
+win.sha512: bee4f31727c9cefb70a2ef2669f2432dd7b882dab412d4f448807a854888890d538cbaefe47020fd17ba002a0e5deac53a27311a640a1cd9d00af5127fcf6555
+mac.22.version: 0.8.126
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-mac-id22.zip
+mac.22.sha512: 9b6b79f44d5cefae9ad857ae687c5b6c6ed5173ea6dab62ddb79266d66783e587464babc9dae9603b3529a097fe2dc9b5e21c1bdadb59aa47b65d225ef615d47
+win.22.version: 0.8.126
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.126/publix-0.8.126-win-id22.zip
+win.22.sha512: 4674cae19b8713d3489f30a3202caa3163eafc6a40a6b085693043c6442e4a5c10e3c5e5faf31b1844669abce3d8a26c25e3a57a2f9367d91eafa16ac33f14be
 notes:
-- „Diagnose senden …“ lädt die Diagnosedaten jetzt verschlüsselt hoch (Upload eingerichtet). Ohne Netz bleibt die Ablage in einem gewählten Ordner.
+- Laufzeit: Die Feldausrichtung (Zahlenblöcke, Formatvarianten) zeichnet ihre Textänderungen nicht mehr einzeln für Rückgängig auf. Die ganze Ausgabe ist ohnehin ein Rückgängig-Schritt; die Einzelaufzeichnung machte unter Windows jeden weiteren Aufruf langsamer und verlängerte auch den Nachlauf.
+- Die Layoutansicht bleibt während der Ausgabe verborgen: Wird sie zwischendurch sichtbar, blendet PubliX sie beim nächsten Seitenabschluss wieder aus. Das Protokoll hält fest, ob und warum sie ausgeblendet wurde.
