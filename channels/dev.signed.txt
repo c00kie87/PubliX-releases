@@ -1,22 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.128
+version: 0.8.129
 date: 2026-12-04
 host: 21 22
-commit: 2f410965dc59e5f5862752f2a341cb4e0b20cbe5
-mac.version: 0.8.128
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.128/publix-0.8.128-mac.zip
-mac.sha512: 431c2a35f74b345cf1339736e297c248582fe297a1218028bdb6077bad5c7aafe3be958ebe6e6e148ef437939123ee556fb4cd4ca109fbb5af3bc86b16edc1d1
-win.version: 0.8.128
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.128/publix-0.8.128-win.zip
-win.sha512: 77453b18340ef66a6009b42b3d5ecfd003894df1b5db589d67cdc9faf316021212184317d765c8756c4a484145871daa74c163e8929c330a5508ab7f68a338eb
-mac.22.version: 0.8.128
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.128/publix-0.8.128-mac-id22.zip
-mac.22.sha512: 63506357e06b346bdb03eebb6119580a62a06cc6122d15c50764f7f083b683659cc827ec51473739933586582d8a496ee065d21838695ed1584abb1251285f5d
-win.22.version: 0.8.128
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.128/publix-0.8.128-win-id22.zip
-win.22.sha512: 235f177a1acfd26c55396c60d0c22623db75f023e2f7a9deaed37a0aaf7272cba334245522ebe356b3ffcb4bf70a9e92eaf4e76060cd87181827d50020281b82
+commit: b7c879510972f55b632133042e45a143412634da
+mac.version: 0.8.129
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.129/publix-0.8.129-mac.zip
+mac.sha512: ec687be1dfdae5539f29749ba6a2c35ba55003a0824c923538738a3323adfabc86a14af8f71facb368b480bf16f14f36a272d198314dd765a786d3cff6f219ee
+win.version: 0.8.129
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.129/publix-0.8.129-win.zip
+win.sha512: 5a6239a41d989b067132bd530b1de9adbb31a9f8c8a2059e196222eee7df5ce7ce2cb85624c8389a25b7d2d73fe30ece6d7f57152ed52d72988fa8c09faf41f8
+mac.22.version: 0.8.129
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.129/publix-0.8.129-mac-id22.zip
+mac.22.sha512: 43e35bd8c7a7869ff8dd7a784a735486339e80fa082d7e07eb32955cbdac25768665316da203dd57cecb3251527fafbd6ac4126294c0294c4ac14e4da3ece4b2
+win.22.version: 0.8.129
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.129/publix-0.8.129-win-id22.zip
+win.22.sha512: 7f2a06660a8a5e49875bfd2edc5c0e46a0f97000268ede611ed307c674260dabd7820c727e47ca1192f63cc9514c9df0ed08b86e15c0708b7026c5cecfcaef03
 notes:
-- Fehler behoben: Nach einer vollständigen Ausgabe erschien unter Windows endlos „Der Inhalt enthält Zeichen, die nicht kodiert werden können“ (seit 0.8.124). Ursache war eine Abfrage für das Protokoll; sie zählt jetzt ohne XML-Umwandlung und zeigt keine Dialoge.
-- Laufzeit: Die Feldausrichtung ruft ihr Skript nur noch auf, wenn ein Feld mit Ausrichtungsregel betroffen ist, und das Skript wird nur einmal übersetzt statt bei jedem Aufruf (WZ17 unter Windows: 1 110 Aufrufe à 0,33 s).
-signature: 9cc7bf111bff44e22d506c9205e46f651726e6770ec307b558ec83f9df44194a7215e8110577388288803de4f6c25d50bd509a96dcef26ae9091e9167ef7290c
+- Feldausrichtung: Einmal-Übersetzung des Skripts aus 0.8.128 zurückgenommen (brachte unter Windows keinen Gewinn). Aufrufe ohne zuständiges Feld entfallen weiterhin.
+- Diagnose: Aufrufe der Feldausrichtung ohne Ergebnis oder mit Fehler werden protokolliert.
+signature: c1c73f941780d922fd1666e4b4e62738613217cf59502bd80d884b21d208d86105e49dde0522620b67fb3793e98f46d67715203d5fd23a2a25562344b1b79b04
