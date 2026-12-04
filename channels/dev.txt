@@ -1,21 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.130
+version: 0.8.131
 date: 2026-12-04
 host: 21 22
-commit: 45ce82df4fe7e51a866fe416e6621a3af40956d4
-mac.version: 0.8.130
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.130/publix-0.8.130-mac.zip
-mac.sha512: e11fad37ed1eac1f84132dadf4ef4671f151bd3b8065c16a39ca82c761fd610e37a4067c65f5008f8cf463b65a40f449b425dd390bef5a33425c88ddde0daa90
-win.version: 0.8.130
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.130/publix-0.8.130-win.zip
-win.sha512: 7e3ab3532ba61334c71b6b0cb99b46fa5cf09e3edf4b7c8fb66ead47ce8a73522ecb1eb32fec77bf1f1b725bf2398a34d3ab9813a56af39ebcd8598ea5e35746
-mac.22.version: 0.8.130
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.130/publix-0.8.130-mac-id22.zip
-mac.22.sha512: c92d4a1a82a93dbcd9960a1b5f515248d6a489561b31fb4d04ce8e1bba330422cad9991dcc5b3b2b8e33fa75efe62c9f8e2a439a7b9b235c580cb3169af60fa4
-win.22.version: 0.8.130
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.130/publix-0.8.130-win-id22.zip
-win.22.sha512: f7be36f257b78cff63b8a041dd358fbe71925e0920b1915546e20b4e5fbc6f57c99d5454a139b80e198ba6bfacad3d7f55e43ccb487141f01c4f1a80bf10b14d
+commit: 9d3c1c441c38e11718cd0f13883cf0032cd71acc
+mac.version: 0.8.131
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-mac.zip
+mac.sha512: 2fb5e23630621ee01aed024f2b466e9476678fe8779a60b8361234eb1bf8eb7a54042a8d79f5c60dd0d4effbcf55e002cf1de702086fbc1fc3d271e5982bb880
+win.version: 0.8.131
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-win.zip
+win.sha512: 51251eaca9203a689193152dfee98dc67091a7be806f533880018e167981f3c277227878f81af2f273863ccc4917505310f84f5645d2eed9e881b01181c45f42
+mac.22.version: 0.8.131
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-mac-id22.zip
+mac.22.sha512: cc8cd38f0789e7eeb24e0597badadc6413655f8e0498f279f30b0ee49edc2278e16f12f012b435e25906d5934eeed276d1c741940b986cd1ee5cd8e719aeec55
+win.22.version: 0.8.131
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-win-id22.zip
+win.22.sha512: 4792db9a505513b8fce28f0efdaf1c0df4c8fcc7270b99845d69848381bb6296f505900054559dfc6226a35835864bb5c7f048c0874f51f7b18bcdfc5f931a22
 notes:
-- Rückgängig je Seite: Die Ausgabe wird nicht mehr als ein einziger Rückgängig-Schritt aufgezeichnet, sondern je fertiger Seite („PubliX: Automatisieren, Seite N“). Der eine Riesenschritt ließ InDesign nach großen Ausgaben bis über eine Stunde ohne Reaktion arbeiten. Bearbeiten › Rückgängig nimmt die Ausgabe jetzt Seite für Seite zurück; schneller verwirft man sie mit „Zurück zur letzten Version“.
-- Bei einem Fehler mitten in der Ausgabe bleiben die fertigen Seiten erhalten, nur die unvollständige Seite wird zurückgenommen.
+- Laufzeit: Herkunfts- und Bedingungsskripte laufen während Automatisieren ohne Rückgängig-Zustandssicherung je Aufruf (WZ17 unter Windows: 702 Aufrufe, 318 s). Die Ausgabe bleibt je Seite rückgängig machbar.
+- Ein Protokoll je Ausgabe: Zu Beginn von Automatisieren wird das bisherige diagnose.log im Unterordner „protokolle“ abgelegt; die letzten 10 bleiben erhalten. „Diagnose senden“ schickt das aktuelle und die zwei vorigen mit.
+- Diagnose: Fehler im Ausrichtungsskript werden mit Zeile protokolliert („Objekt existiert nicht mehr“ bei einzelnen Tabellen).
