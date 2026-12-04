@@ -1,22 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.132
+version: 0.8.133
 date: 2026-12-04
 host: 21 22
-commit: f0d44adcc2ac40a7eb8bfaa00af98ab14c27e030
-mac.version: 0.8.132
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-mac.zip
-mac.sha512: 104a41be40635da87d676c6bcfead6ea7b49df7b2b679225b564173e53f0a515e8c883245f34d3629d48ed6a86e47fb2120547017456255cd50d45e778127cf5
-win.version: 0.8.132
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-win.zip
-win.sha512: b3c46b55bcc1cfff45f31206444893f27bdf6882d2bd79febfbd1e01d531178ea28ba712ddf3d7534cc8724cdd87ac4aabb0d202c54c67e1a8495f291ef653fb
-mac.22.version: 0.8.132
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-mac-id22.zip
-mac.22.sha512: 6e39657551e2a523a0b8403797bb0ae46ffe96dd688c888f6c93f814473bc7022fa931fc01532b5e9fc372bbefa798c92fddd9cca84e0e8229be3817c7fb023b
-win.22.version: 0.8.132
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-win-id22.zip
-win.22.sha512: 033be218c4a5652c66965f536721e548df62c91e7a353623031415396b37e28ae7c341f708347a36cfaba572f5230c76aa8ec5df495f5cbcaf84e5b1529c738a
+commit: 43b2ad93619c76c6aece35bf5b5101ed56ca680e
+mac.version: 0.8.133
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-mac.zip
+mac.sha512: 110fa456ea6667e76250cb9a8c4f2d600824cc6199b2c4a483d5c5c95afbd20f16841402df0cb1ad6626285410cd1e1d5a705412a04b2a348a02f44a137b8c70
+win.version: 0.8.133
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-win.zip
+win.sha512: 059f801b10f1f6ecef5c11dedd780a0c3cf0a441dafac2f3d3844cec562e886229314499b2fa13393c5be4e6593b2f91ebc9c16402929d1b05f25831b892188e
+mac.22.version: 0.8.133
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-mac-id22.zip
+mac.22.sha512: d5db4a8556242fcac3ef64df12a539cfcabab87d74d1cbdf223933d06df95471c06d8eba21d8f6fc13b7e204081edc7de6668c3968aefb9700726898865ecf51
+win.22.version: 0.8.133
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-win-id22.zip
+win.22.sha512: 1bff7a517efb7bdd153255000375504032ef177e8ef5d7141dcee91eaa9ada075f20251e854d7da5a6abbfaff3f6d7518deafec5471b7ab091fdd4386bac737c
 notes:
-- Fehler behoben: Die Ausrichtung der Zahlen in Tabellen griff seit 0.8.126 fast nirgends mehr. Ursache war der schnelle Skriptmodus ohne Rückgängig-Sicherung; darin fand das Ausrichtungsskript seine eigenen Hilfsobjekte nicht mehr. Die Feldausrichtung läuft wieder im sicheren Modus – dank Rückgängig je Seite ohne die frühere Verlangsamung.
-- Herkunftsskripte ebenfalls wieder im sicheren Modus (Vorsichtsmaßnahme zu 0.8.131).
-signature: 4b75861f2fcf2255f010491c1cc16aac5f25a0a905ce63d1207484a0e0cdc6f30942dc6471f4b2d0204ec2e079e33b9a9955b44e6a802c50327ae63dfc6e7b0a
+- Schneller: Die Zahlenausrichtung in Tabellen wird nach dem Setzen der Spaltenbreiten nicht mehr vollständig wiederholt. PubliX übernimmt die Messwerte des ersten Durchlaufs und setzt nur noch den Versatz für zentrierte oder rechtsbündige Zellen.
+- Schneller: Beim Suchen der ausgerichteten Felder werden Absatztexte nur noch einmal gelesen.
+signature: adb9f7feffb6b11023d116e8b4e85520292edaa61e5ab6afd9e23fe05e13ee91c299bf8afaa84cbd999c6d02a7dc15141d69351525b9405a55dcf51233d83101
