@@ -1,22 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.131
+version: 0.8.132
 date: 2026-12-04
 host: 21 22
-commit: 9d3c1c441c38e11718cd0f13883cf0032cd71acc
-mac.version: 0.8.131
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-mac.zip
-mac.sha512: 2fb5e23630621ee01aed024f2b466e9476678fe8779a60b8361234eb1bf8eb7a54042a8d79f5c60dd0d4effbcf55e002cf1de702086fbc1fc3d271e5982bb880
-win.version: 0.8.131
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-win.zip
-win.sha512: 51251eaca9203a689193152dfee98dc67091a7be806f533880018e167981f3c277227878f81af2f273863ccc4917505310f84f5645d2eed9e881b01181c45f42
-mac.22.version: 0.8.131
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-mac-id22.zip
-mac.22.sha512: cc8cd38f0789e7eeb24e0597badadc6413655f8e0498f279f30b0ee49edc2278e16f12f012b435e25906d5934eeed276d1c741940b986cd1ee5cd8e719aeec55
-win.22.version: 0.8.131
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.131/publix-0.8.131-win-id22.zip
-win.22.sha512: 4792db9a505513b8fce28f0efdaf1c0df4c8fcc7270b99845d69848381bb6296f505900054559dfc6226a35835864bb5c7f048c0874f51f7b18bcdfc5f931a22
+commit: f0d44adcc2ac40a7eb8bfaa00af98ab14c27e030
+mac.version: 0.8.132
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-mac.zip
+mac.sha512: 104a41be40635da87d676c6bcfead6ea7b49df7b2b679225b564173e53f0a515e8c883245f34d3629d48ed6a86e47fb2120547017456255cd50d45e778127cf5
+win.version: 0.8.132
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-win.zip
+win.sha512: b3c46b55bcc1cfff45f31206444893f27bdf6882d2bd79febfbd1e01d531178ea28ba712ddf3d7534cc8724cdd87ac4aabb0d202c54c67e1a8495f291ef653fb
+mac.22.version: 0.8.132
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-mac-id22.zip
+mac.22.sha512: 6e39657551e2a523a0b8403797bb0ae46ffe96dd688c888f6c93f814473bc7022fa931fc01532b5e9fc372bbefa798c92fddd9cca84e0e8229be3817c7fb023b
+win.22.version: 0.8.132
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.132/publix-0.8.132-win-id22.zip
+win.22.sha512: 033be218c4a5652c66965f536721e548df62c91e7a353623031415396b37e28ae7c341f708347a36cfaba572f5230c76aa8ec5df495f5cbcaf84e5b1529c738a
 notes:
-- Laufzeit: Herkunfts- und Bedingungsskripte laufen während Automatisieren ohne Rückgängig-Zustandssicherung je Aufruf (WZ17 unter Windows: 702 Aufrufe, 318 s). Die Ausgabe bleibt je Seite rückgängig machbar.
-- Ein Protokoll je Ausgabe: Zu Beginn von Automatisieren wird das bisherige diagnose.log im Unterordner „protokolle“ abgelegt; die letzten 10 bleiben erhalten. „Diagnose senden“ schickt das aktuelle und die zwei vorigen mit.
-- Diagnose: Fehler im Ausrichtungsskript werden mit Zeile protokolliert („Objekt existiert nicht mehr“ bei einzelnen Tabellen).
+- Fehler behoben: Die Ausrichtung der Zahlen in Tabellen griff seit 0.8.126 fast nirgends mehr. Ursache war der schnelle Skriptmodus ohne Rückgängig-Sicherung; darin fand das Ausrichtungsskript seine eigenen Hilfsobjekte nicht mehr. Die Feldausrichtung läuft wieder im sicheren Modus – dank Rückgängig je Seite ohne die frühere Verlangsamung.
+- Herkunftsskripte ebenfalls wieder im sicheren Modus (Vorsichtsmaßnahme zu 0.8.131).
