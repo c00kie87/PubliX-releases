@@ -1,21 +1,20 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.133
+version: 0.8.134
 date: 2026-12-04
 host: 21 22
-commit: 43b2ad93619c76c6aece35bf5b5101ed56ca680e
-mac.version: 0.8.133
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-mac.zip
-mac.sha512: 110fa456ea6667e76250cb9a8c4f2d600824cc6199b2c4a483d5c5c95afbd20f16841402df0cb1ad6626285410cd1e1d5a705412a04b2a348a02f44a137b8c70
-win.version: 0.8.133
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-win.zip
-win.sha512: 059f801b10f1f6ecef5c11dedd780a0c3cf0a441dafac2f3d3844cec562e886229314499b2fa13393c5be4e6593b2f91ebc9c16402929d1b05f25831b892188e
-mac.22.version: 0.8.133
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-mac-id22.zip
-mac.22.sha512: d5db4a8556242fcac3ef64df12a539cfcabab87d74d1cbdf223933d06df95471c06d8eba21d8f6fc13b7e204081edc7de6668c3968aefb9700726898865ecf51
-win.22.version: 0.8.133
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.133/publix-0.8.133-win-id22.zip
-win.22.sha512: 1bff7a517efb7bdd153255000375504032ef177e8ef5d7141dcee91eaa9ada075f20251e854d7da5a6abbfaff3f6d7518deafec5471b7ab091fdd4386bac737c
+commit: add8fa67e8bfdbe58eaa71329250e36562d16c02
+mac.version: 0.8.134
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.134/publix-0.8.134-mac.zip
+mac.sha512: aa66517e808264107182ba0d6b4e412d82a0e4a5bbcb68e63a0cc9e9b3f30510047ba4e5d15aa7a42fbca5f3793d20793fce29b057a1a37adb9da99aa5fcf8bd
+win.version: 0.8.134
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.134/publix-0.8.134-win.zip
+win.sha512: 31519536dce307607254168b492523005a6171db02b908f051c59d96412ce61decb0364fa7f9d569b45ecf9fd0227467a9f0b913f97c64bf0eec583bd8153b5c
+mac.22.version: 0.8.134
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.134/publix-0.8.134-mac-id22.zip
+mac.22.sha512: 17936ff01cab92ac91b40def0fe54918782b4af7b054da4f19799d3eae37775018770e2b78c0f3b482aa8ebe9256dedfdb42e2f03ec348e1c0ceff1cc4e26c54
+win.22.version: 0.8.134
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.134/publix-0.8.134-win-id22.zip
+win.22.sha512: 7f6525a6e6a4cac1fdba1fb036b7575f13ad6f138c1fb983e6ea8be0d29979da6e5d05081629d27e1df99872e2618cf3d6a30efe8140312fb95aec017e4c3a08
 notes:
-- Schneller: Die Zahlenausrichtung in Tabellen wird nach dem Setzen der Spaltenbreiten nicht mehr vollständig wiederholt. PubliX übernimmt die Messwerte des ersten Durchlaufs und setzt nur noch den Versatz für zentrierte oder rechtsbündige Zellen.
-- Schneller: Beim Suchen der ausgerichteten Felder werden Absatztexte nur noch einmal gelesen.
+- Fehler behoben: Passte ein langer Zellentext beim Ausmessen der Tabelle nicht in seine Zelle, wurde nur der sichtbare Teil gemessen. Die Spalte wurde dann zu schmal, und eine Nachbarspalte mit kurzem Inhalt bekam den Platz (z. B. „Set-Inhalt“ 16 mm, „Inhalt“ 134 mm). Solche Zellen werden jetzt vollständig in einem vorübergehenden Messrahmen gemessen.
