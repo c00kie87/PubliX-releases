@@ -1,23 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.137
+version: 0.8.138
 date: 2026-12-07
 host: 21 22
-commit: 005b47f1ca125ce14c008a02397a98e02b9b7ac6
-mac.version: 0.8.137
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.137/publix-0.8.137-mac.zip
-mac.sha512: 06c24ce4b9e6aa0929a2075a2afde483353f82d8ef7b9fdd14dbcd4675aa83ce6c30c3bc094de606cad0653d1a0473f98e84d01c9abf72f58437c749e4a1e4bb
-win.version: 0.8.137
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.137/publix-0.8.137-win.zip
-win.sha512: eb2892dbf1b7c2c2a2742dc6b6d007f8b2aa99a5e3b902bb0786ae2475c1f57afa5c0fb49c325b0f397912b11798fe244a9535b49be8e1600d6b3f2ce4178e0d
-mac.22.version: 0.8.137
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.137/publix-0.8.137-mac-id22.zip
-mac.22.sha512: 11643a384993fcc31af4d803e34a9f6103eb3888bcac86b10697373185418b15d57d5fafe991e3cb7bc513603658a7750bfad20cafef876f234e035a96845b67
-win.22.version: 0.8.137
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.137/publix-0.8.137-win-id22.zip
-win.22.sha512: 3cf571333f5b6ec0afec1bf0f7c25ca198ac36fb9457b5a683dc58e70ba8d6f0baba39f8064a60e65a4af5dc505453527fa08013610b5bcaf064f71d0235359b
+commit: 0274deb8c93324062c191f44184254db895274c9
+mac.version: 0.8.138
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-mac.zip
+mac.sha512: e2c20a0a4e794c46e92c26c93df5350b4dbef6192c3091c7010d39aa8b12a293120550d207337e2fd4f9deaa6a345ad31d72615f300e63e28033dfe2633eb1a2
+win.version: 0.8.138
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-win.zip
+win.sha512: 635cb8a8bed0ea49733c44c9b41669869fb2ca5a6f1bd610ab8bda0cc3b056800a4b58675b3bb114ec99471c62077767031fb49208f67fd8f7a1f6229ba1a0be
+mac.22.version: 0.8.138
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-mac-id22.zip
+mac.22.sha512: 565bcd4c21e8d23cf89f09ba945838ec02327ec0903d0983c159e66a1f6a4419f0a97f11e0881ed25bf0ea1c7a51d797ad9ccc0a7fc277c9a29c811c11464d15
+win.22.version: 0.8.138
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-win-id22.zip
+win.22.sha512: 341dd0ffe1d860c984fe824c7d3f996eb072f7063bbf39aa34e726c20cd1cce35f88b49ed2dc3f9bdff8b9564373f3281f91e92285ebd02712955373a6be77a7
 notes:
-- Deutlich schneller bei großen Kreuztabellen mit geteilten Zellen (Windows-Lauf 07.12.: eine Tabelle mit 172 Zeilen kostete rund 2 900 s, weil sie vor und nach dem Zellenteilen je zweimal vollständig ausgerichtet wurde): Die Ausrichtung läuft jetzt erst nach dem Teilen.
-- Der Abschluss der Feldausrichtung übernimmt die Messwerte auch dann, wenn einzelne Zeilen nicht ausgerichtet werden können – vorher richtete eine einzige Problemzeile die ganze Tabelle erneut aus.
-- Einzüge der ausgerichteten Werte setzt PubliX direkt statt per Skript (unter Windows kostete jeder Skript-Schreibzugriff rund 0,2 s).
-signature: e892f435eca95ad5d2e3232f4c9aadb8967e7f8355f8e54bfe27cedf17305142b18665db6c18896cf55066d3a367479aa0150d64fa61ddb06745242970a6340e
+- Template-Bibliothek löschen: Liegt eine Bibliothek im Projektordner und zusätzlich in der allgemeinen Ablage, werden jetzt beide gelöscht (vorher erschien die zweite sofort wieder). Unter Windows wird vorher der Schreibschutz entfernt; jeder Schritt steht im Protokoll.
+- Ausgabe: Beginn jeder Einheit wird protokolliert, damit sich Abbrüche genau zuordnen lassen.
+signature: 1c80fa8cf07826d904a433d1f92f80fdd75246c17dbb955df1b6ef43be4877190a373d65da6f3b96328f49d22877faa35581769838b4247fd3429150b93cdb07
