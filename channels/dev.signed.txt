@@ -1,21 +1,27 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.139
+version: 0.8.140
 date: 2026-12-07
 host: 21 22
-commit: 9e8be883241ca468743aaebe95cc3ce9c51eaa4f
-mac.version: 0.8.139
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-mac.zip
-mac.sha512: d6cfa50b808d9b11e575a5a2ed971a35d74e4ea18a89b39ea0b70e2686c562cb379f8234c2496ae58abade1f760469fdc78921301cc57ef5b31416bd97c79942
-win.version: 0.8.139
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-win.zip
-win.sha512: a8f38e8467304f223af829e26f6252952cb0550fefafd208f6e571e361e14c5ace3a54a1d1f99c93c146bf4a264eeb3e24b6441dcce124a7adf8d9f633965b95
-mac.22.version: 0.8.139
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-mac-id22.zip
-mac.22.sha512: d19498be6e11fcdbfb2cd5a7b811d8ca073dfc6d0af3d35f893da2ae9e01f3928698a3bbc42a8c2bfdac71b02961f7aea9d76f5e463b27fe8e6d9cf2386ad077
-win.22.version: 0.8.139
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-win-id22.zip
-win.22.sha512: e389e547cf214388aff03656064b03694de7f65b5fcd1a7e3848a29902c9f35b336ce102b0db4addcf71ec795d281718abfe167b9faa8cc0d7bed5489f9bd9f7
+commit: 66f6e4d6691e9f58c98c9da71a0dd8acde7decf2
+mac.version: 0.8.140
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-mac.zip
+mac.sha512: 29172d2991ee517930e6361c980cb88e1f767df11fdc7fcda8521c6c86c7f920475232f90927b9c1343a2be76a1a5ae34f51c8add08cad30d72802193c44a4df
+win.version: 0.8.140
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-win.zip
+win.sha512: 91f28c2d6d2655b483d6acba4bf9fc2dba4d757b4e97f2f78ee9c26a1de87f8b95b14bbfe5cda087cbb95beb9d8606b2e4c41f54e76a19b856d990a3b552fd76
+mac.22.version: 0.8.140
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-mac-id22.zip
+mac.22.sha512: c979c9f2f6f5c29eadd8cc0669853f8e721fea47db63772fee7eba43c604f17cbb206adb24916fea17ec09887f3a56745ea7a4d7be9dbd6d994019476330fa23
+win.22.version: 0.8.140
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-win-id22.zip
+win.22.sha512: 71bdee7e367c52f7a74bd61597a70b5bb94d9370d886762513ec7f676c36423167336111d113e238e72aa267d777a5d72926bf6f7ee463037b72535e7e8134ae
 notes:
-- Grafikzellen in Tabellen: Bildrahmen in Grafikzellen werden beim Automatisieren befüllt – in Kreuztabellen mit dem Datensatz der jeweiligen Spalte bzw. Zeile (z. B. Produktbilder im Tabellenkopf). Ohne Bild wird der Rahmen nach „Leeren Rahmen löschen“ entfernt.
-signature: 73c504548501d78a5f45880f08ba2e19ac9e453ecbf4a53fe408d743b6d040db6abca30fd463c90d9162e08f604647fad11105e64b77a8b12137368fbe0eab05
+- Fehlerbehebungen aus der Code-Durchsicht:
+- „Teilen nach Spalten, nur wenn zu breit“ teilt passende Tabellen nicht mehr.
+- Die automatische Spaltenteilung berücksichtigt Textspalten und Spaltenabstand des Rahmens.
+- Projekte, Arbeitskopien und Kapitelordner in Ordnern mit Umlauten laden unter Windows zuverlässig.
+- Ein neuer Platzhalter wird nicht mehr in einen veralteten Wert verschachtelt.
+- Rahmenregeln, die sich nur in „Leere Platzhalter entfernen“ unterscheiden, werden als geändert erkannt.
+- Kleinere Korrekturen (Exportname, Bildpfade mit Sonderzeichen, Bibliotheksanzeige ohne Bibliothek).
+signature: add5945b06dc01b83074c6412982ffa7a8c2b4a5570c9d69586da5806a7aeb4fab5766d959ae852c70645ff5d85095cee0e65e98f0d9c16143f1c942ddeb6d07
