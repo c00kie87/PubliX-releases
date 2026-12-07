@@ -1,22 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.138
+version: 0.8.139
 date: 2026-12-07
 host: 21 22
-commit: 0274deb8c93324062c191f44184254db895274c9
-mac.version: 0.8.138
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-mac.zip
-mac.sha512: e2c20a0a4e794c46e92c26c93df5350b4dbef6192c3091c7010d39aa8b12a293120550d207337e2fd4f9deaa6a345ad31d72615f300e63e28033dfe2633eb1a2
-win.version: 0.8.138
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-win.zip
-win.sha512: 635cb8a8bed0ea49733c44c9b41669869fb2ca5a6f1bd610ab8bda0cc3b056800a4b58675b3bb114ec99471c62077767031fb49208f67fd8f7a1f6229ba1a0be
-mac.22.version: 0.8.138
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-mac-id22.zip
-mac.22.sha512: 565bcd4c21e8d23cf89f09ba945838ec02327ec0903d0983c159e66a1f6a4419f0a97f11e0881ed25bf0ea1c7a51d797ad9ccc0a7fc277c9a29c811c11464d15
-win.22.version: 0.8.138
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.138/publix-0.8.138-win-id22.zip
-win.22.sha512: 341dd0ffe1d860c984fe824c7d3f996eb072f7063bbf39aa34e726c20cd1cce35f88b49ed2dc3f9bdff8b9564373f3281f91e92285ebd02712955373a6be77a7
+commit: 9e8be883241ca468743aaebe95cc3ce9c51eaa4f
+mac.version: 0.8.139
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-mac.zip
+mac.sha512: d6cfa50b808d9b11e575a5a2ed971a35d74e4ea18a89b39ea0b70e2686c562cb379f8234c2496ae58abade1f760469fdc78921301cc57ef5b31416bd97c79942
+win.version: 0.8.139
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-win.zip
+win.sha512: a8f38e8467304f223af829e26f6252952cb0550fefafd208f6e571e361e14c5ace3a54a1d1f99c93c146bf4a264eeb3e24b6441dcce124a7adf8d9f633965b95
+mac.22.version: 0.8.139
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-mac-id22.zip
+mac.22.sha512: d19498be6e11fcdbfb2cd5a7b811d8ca073dfc6d0af3d35f893da2ae9e01f3928698a3bbc42a8c2bfdac71b02961f7aea9d76f5e463b27fe8e6d9cf2386ad077
+win.22.version: 0.8.139
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.139/publix-0.8.139-win-id22.zip
+win.22.sha512: e389e547cf214388aff03656064b03694de7f65b5fcd1a7e3848a29902c9f35b336ce102b0db4addcf71ec795d281718abfe167b9faa8cc0d7bed5489f9bd9f7
 notes:
-- Template-Bibliothek löschen: Liegt eine Bibliothek im Projektordner und zusätzlich in der allgemeinen Ablage, werden jetzt beide gelöscht (vorher erschien die zweite sofort wieder). Unter Windows wird vorher der Schreibschutz entfernt; jeder Schritt steht im Protokoll.
-- Ausgabe: Beginn jeder Einheit wird protokolliert, damit sich Abbrüche genau zuordnen lassen.
-signature: 1c80fa8cf07826d904a433d1f92f80fdd75246c17dbb955df1b6ef43be4877190a373d65da6f3b96328f49d22877faa35581769838b4247fd3429150b93cdb07
+- Grafikzellen in Tabellen: Bildrahmen in Grafikzellen werden beim Automatisieren befüllt – in Kreuztabellen mit dem Datensatz der jeweiligen Spalte bzw. Zeile (z. B. Produktbilder im Tabellenkopf). Ohne Bild wird der Rahmen nach „Leeren Rahmen löschen“ entfernt.
+signature: 73c504548501d78a5f45880f08ba2e19ac9e453ecbf4a53fe408d743b6d040db6abca30fd463c90d9162e08f604647fad11105e64b77a8b12137368fbe0eab05
