@@ -1,24 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.142
+version: 0.8.143
 date: 2026-12-07
 host: 21 22
-commit: 858c3a89b5fb5886104cbdf7ece7637d15c59b71
-mac.version: 0.8.142
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.142/publix-0.8.142-mac.zip
-mac.sha512: b032726e183a34600a721a74beca0b65117696a701d3130bd976fc335f19af82b42aaacb94d46d91624a49efb8c1f33f35bd742ce0ffef94d6bc8b0cc4c26657
-win.version: 0.8.142
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.142/publix-0.8.142-win.zip
-win.sha512: 698ddfc79509b2da3e8c8d347d7d713eba78e37f143fe70a77b961d71a04817030ed21f5ae814d228a25cd188da08a64c9a656fb95da3cc96ed43204af8c3ed6
-mac.22.version: 0.8.142
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.142/publix-0.8.142-mac-id22.zip
-mac.22.sha512: 6f40c5af5bf08b67edcd41725e0025b8d8a4cb2335f928c8a03738e8ef7e8daa7a89a3294cb768c60c7fdafee24931557ab2b29de2abea1c0fdf8dc709328995
-win.22.version: 0.8.142
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.142/publix-0.8.142-win-id22.zip
-win.22.sha512: 103b076b5659d5002d60396410b053a338e7c485cea1db491a057e2ff039920c443e57a2251d4e77c1d4a5115c24b8d92cd759f1ae203fe34cb5c67bf5e71a13
+commit: 536890682b8ab2dcf1511454019b128f938fcf90
+mac.version: 0.8.143
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.143/publix-0.8.143-mac.zip
+mac.sha512: 79fdac6da1ba73412ae7fcde86fc166746537e8a4e2eddbd01883c10c4e6d17f56790260f0371c578aecba37b3f5bed1cd0f4a140bb817b39777fbeeef208cb3
+win.version: 0.8.143
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.143/publix-0.8.143-win.zip
+win.sha512: 0c3b713c6fe011d8f389f2c1d7929153cb95f5fd05560255776b7668b351046297b73140bee33fb40f0ade670be5649c48c4dabcb9b23064d573ec65a89d7539
+mac.22.version: 0.8.143
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.143/publix-0.8.143-mac-id22.zip
+mac.22.sha512: ecd2c284071a469edc9770c27b50fb74738fb743a777b8a53fa08c5c729f5ebb7f53ec986a39777146cf1818202783ad379c920a7e4f0b5c207f695eb5cf5c62
+win.22.version: 0.8.143
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.143/publix-0.8.143-win-id22.zip
+win.22.sha512: 92fc96ff93c6a6ff37f7c1fdffa1d207fe89a3f35e3397f6558e58a3d0e7a084218e977673c7a6e7ee815a7d4f31793faf9a37fa82515c5265745465e1825c48
 notes:
-- Schneller (Zwischenspeicher):
-- Ablagepfade werden einmal je Sitzung ermittelt statt bei jeder Protokollzeile.
-- Aktive Quelle, Plugin-Einstellungen und Kreuztabellen werden nur bei Änderung neu gelesen.
-- Bildordner werden während der Ausgabe nur einmal ermittelt.
-- Tabellen berechnen Vorschauwerte nur noch für die Datenvorschau.
+- Schneller bei großen Tabellen:
+- Feldelemente werden zuerst im betroffenen Textbereich gesucht statt im ganzen Textabschnitt.
+- Platzhalter einer Zelle werden per binärer Suche gefunden.
+- Fehlende HTML-Zeichenformate und Fortsetzungsprüfungen werden je Lauf nur einmal ermittelt.
