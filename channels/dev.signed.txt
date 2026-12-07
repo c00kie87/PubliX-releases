@@ -1,27 +1,24 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.140
+version: 0.8.141
 date: 2026-12-07
 host: 21 22
-commit: 66f6e4d6691e9f58c98c9da71a0dd8acde7decf2
-mac.version: 0.8.140
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-mac.zip
-mac.sha512: 29172d2991ee517930e6361c980cb88e1f767df11fdc7fcda8521c6c86c7f920475232f90927b9c1343a2be76a1a5ae34f51c8add08cad30d72802193c44a4df
-win.version: 0.8.140
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-win.zip
-win.sha512: 91f28c2d6d2655b483d6acba4bf9fc2dba4d757b4e97f2f78ee9c26a1de87f8b95b14bbfe5cda087cbb95beb9d8606b2e4c41f54e76a19b856d990a3b552fd76
-mac.22.version: 0.8.140
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-mac-id22.zip
-mac.22.sha512: c979c9f2f6f5c29eadd8cc0669853f8e721fea47db63772fee7eba43c604f17cbb206adb24916fea17ec09887f3a56745ea7a4d7be9dbd6d994019476330fa23
-win.22.version: 0.8.140
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.140/publix-0.8.140-win-id22.zip
-win.22.sha512: 71bdee7e367c52f7a74bd61597a70b5bb94d9370d886762513ec7f676c36423167336111d113e238e72aa267d777a5d72926bf6f7ee463037b72535e7e8134ae
+commit: 2d77f32cb749e41746a2b814c25023d9baa08cd5
+mac.version: 0.8.141
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.141/publix-0.8.141-mac.zip
+mac.sha512: ab9cd256513a7499e70672394773f93eaa4bb3ddf6b8b5e5f1d3b01efe0437e8aa92a4bcab83afdd165da0632156fadc2dbc9a432599c59e665d98cf5172d0c3
+win.version: 0.8.141
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.141/publix-0.8.141-win.zip
+win.sha512: 7867c36daf6974171f64ed807bd876a6d19f302bebdd912878ef0ec7b31423969687a6a81b5a3f5101e6bb4b43b46cfd2f0adae046d0535b9f04318f14bf50c7
+mac.22.version: 0.8.141
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.141/publix-0.8.141-mac-id22.zip
+mac.22.sha512: eab9bd3ee4299e8cf55e4d3931c9269a2d874a9c6350bd0f3c5f515ad032ebb47a026d0632d9f386b78e15be40ce517c034461b20b353f138889e42389def7fb
+win.22.version: 0.8.141
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.141/publix-0.8.141-win-id22.zip
+win.22.sha512: 3afcaaf689480b84765bb1cb849676d546c5284fdac24ff3c4441c802b2c12f6f5dc994505cadb1ebdec9efbabb7f457ef409743949ee8bd5cecabe59a121c8a
 notes:
-- Fehlerbehebungen aus der Code-Durchsicht:
-- „Teilen nach Spalten, nur wenn zu breit“ teilt passende Tabellen nicht mehr.
-- Die automatische Spaltenteilung berücksichtigt Textspalten und Spaltenabstand des Rahmens.
-- Projekte, Arbeitskopien und Kapitelordner in Ordnern mit Umlauten laden unter Windows zuverlässig.
-- Ein neuer Platzhalter wird nicht mehr in einen veralteten Wert verschachtelt.
-- Rahmenregeln, die sich nur in „Leere Platzhalter entfernen“ unterscheiden, werden als geändert erkannt.
-- Kleinere Korrekturen (Exportname, Bildpfade mit Sonderzeichen, Bibliotheksanzeige ohne Bibliothek).
-signature: add5945b06dc01b83074c6412982ffa7a8c2b4a5570c9d69586da5806a7aeb4fab5766d959ae852c70645ff5d85095cee0e65e98f0d9c16143f1c942ddeb6d07
+- Genauere Laufzeitmessung für die Diagnose:
+- Das Protokoll schlüsselt die Tabellenskripte nach Art auf (Ausgleichen, Spaltenbreiten, Zellen teilen, Teile einpassen usw.).
+- Das Protokoll schlüsselt das Laden der Bilder nach Schritten auf (Platzieren, in Rahmen übernehmen, Importeigenschaften, verankerte Bilder, Einpassen).
+- Die Abschlussmeldung bleibt kurz; die Aufschlüsselung steht nur im Protokoll.
+signature: a8086a9e3078866cedd62ff85edba8223ed48eb0e5682c9cac0fecfaaa68055f58b93680a06a3f1fade2c09852b193c24c920d2395d9fc12214a81f0c9e6e007
