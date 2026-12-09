@@ -1,24 +1,24 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.148
+version: 0.8.149
 date: 2026-12-09
 host: 21 22
-commit: 9972261b1aea76f0894fa7be581c424627b21c5c
-mac.version: 0.8.148
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-mac.zip
-mac.sha512: 2b22eb261faddbae6c70f286818c6ba77d00a38ed4405b4a7f508b7f080b29f47ccfd013f2408c5a3da431d1373e6c1a37650f336bce919026442c377d1440c6
-win.version: 0.8.148
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-win.zip
-win.sha512: 3ac55dfd10f5e975fa4d114e1159ac863035aca74a59ede93a327abd2df8fc2f36e010795dadaed339463bcd3f7cec51678b1d37d5c6db2414dd55158639ce9c
-mac.22.version: 0.8.148
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-mac-id22.zip
-mac.22.sha512: 3b3e3e5e5d2483b5d20af13e3f8e6461a72407d9ca6cbd284155349fc3294d4801882e83d1ea15fe3f491b1e6a59ebd855408e02f152f558fad61ef71ea31a97
-win.22.version: 0.8.148
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-win-id22.zip
-win.22.sha512: 1d1285a28fb773679de56f2a42f0e4dbd54aa4f281481cd5055248dea49358662ee23bb17861527d4671ed1d7730ad067a66206d14b50590133f5c4c70cae61b
+commit: 7ddb2e28d9288f009cf47ec880daaf5200bea670
+mac.version: 0.8.149
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.149/publix-0.8.149-mac.zip
+mac.sha512: aa47499f4cc28b4506cdc9e4bc970803f52f9e15e998b8fbeee88805181fe878811b345bdb1112f7d506c36aa7bf70493aa3ac4640f0f131283b850e5ad12730
+win.version: 0.8.149
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.149/publix-0.8.149-win.zip
+win.sha512: 5abd7f201959d0443fc520ebcc1c24834c36db15520a61a3ac4bca3e914fc627f44acca93a9a6662a08cd03ec5a2b20e120783de622d607b122a85b4288e7e30
+mac.22.version: 0.8.149
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.149/publix-0.8.149-mac-id22.zip
+mac.22.sha512: bf784af08f76be4cc07ddca8078f1ec046cd455e17bf7eb7b1f7fbfcc93317bc266cefb5ea43df07d62ec49910660cb8505ade0ceb5c9f6c3bc948c4fd478906
+win.22.version: 0.8.149
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.149/publix-0.8.149-win-id22.zip
+win.22.sha512: e8bc7b31a0117a6ef21e68266c8e5615561cd3899864b3b72716d96db936396bdb21fce8d7b5af2ff2b5b9815067ee3250249364e1bd474c84237ae4be784582
 notes:
-- Grafikzellen, Templates und Projektprüfung:
-- Bilder in Grafikzellen (und anderen Rahmen ohne eigenen Druckbogen) werden direkt eingesetzt statt per Skript.
-- Beim Einsetzen eines Templates zur Bearbeitung werden Textrahmen mit Übersatz zuverlässig erkannt und vergrößert.
-- Die Projektprüfung nennt fehlende Felder mit lesbarem Namen, gesammelt je Konfiguration, und weist darauf hin, dass das kein Fehler sein muss.
-signature: a91523581688b024ca268eede629dbffe69943be0cb7fd2a3c82cafe85437765565d4906cc6f32732a00d56268acb3249655b88db3ea6156e13e63ced6250600
+- Rückgängig schneller und verlässlicher:
+- Die Statusfarben der Platzhalter legen keinen eigenen Rückgängig-Schritt mehr an – Rückgängig trifft wieder die eigene Änderung.
+- Ohne Anlass prüft PubliX das Dokument seltener nach (große Dokumente blieben sonst immer wieder kurz stehen).
+- Das Protokoll nennt die Dauer jeder längeren Prüfung im Leerlauf.
+signature: 3ee412bcd00d17a0e05291917ecbd1ba4b645fe980b28f6eb531f97713433a434204c066387e9522c2df45be278778dcb7c578520fcce80d9e3ca0895382920b
