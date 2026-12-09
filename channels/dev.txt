@@ -1,23 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.151
+version: 0.8.152
 date: 2026-12-09
 host: 21 22
-commit: da122807f9518f4b1c51100d516f4f0cebfc4e3c
-mac.version: 0.8.151
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-mac.zip
-mac.sha512: b559f4e001950f940002b04e48c34485b023333dbc5d4ba940cb01a4da266245923317de3adc51017d36211e6c464d03286420ce92d7712120c0854a9f97d2f4
-win.version: 0.8.151
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-win.zip
-win.sha512: 3d46e702a98f01dc36fafca7358c20fc43c2d41e9d7f83e078c9133bda496427edc8b3d5ad3f3378bb226abe0e4fafc5cc46ef9f5c9d7160490225fb4ab38028
-mac.22.version: 0.8.151
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-mac-id22.zip
-mac.22.sha512: b79afb11e71d0c30a3b56d9867626386f1dac72f9f2a5e6d39c3210cc533e0e0e9ecc32fa9538e0803d8ade431927ddd684d0da4d4c6c76844d88a8f96dde4e5
-win.22.version: 0.8.151
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-win-id22.zip
-win.22.sha512: b90ff6fc4ed1bff9d8ec85758bb7355076b0d227a79359dc722880c46bf5e3fe96532abc964c7c8afa4f93099c99b8f409ab50ca5d5bb87ee0a92a97748ddd55
+commit: 159bddd707baf2ea62cbb24c36e9ea7d159257fa
+mac.version: 0.8.152
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.152/publix-0.8.152-mac.zip
+mac.sha512: e9e48e711cadfa660b38bee60b340bf3802fdb1f6f924969cc3acc5a1dd84c553155410f7c547662c71c61ef672712d192b8d6a75daf18484f0f12ebd3121fa2
+win.version: 0.8.152
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.152/publix-0.8.152-win.zip
+win.sha512: 2972fae193bbeecae60f688d5295f6e448168ba9ceefaa02f5c15624a13a32f8f71081eb17eabc548278a2e6e5bd46c2f9152035afd2ae5a3670b26435d70a9c
+mac.22.version: 0.8.152
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.152/publix-0.8.152-mac-id22.zip
+mac.22.sha512: 8615cdc87d992fb3c2f5f87da41d66e0667fe9982d9f72092533373d6d0bd25d6a015ce7713679b3bc2858db8f930953ab0be5825887e0fe2e7ffdfcb2ea09aa
+win.22.version: 0.8.152
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.152/publix-0.8.152-win-id22.zip
+win.22.sha512: 229862ce1778ce8b97df987154319cb6a149ccf218f81fdf0658011409fe3332f44aedfdc6463af303896321f4b3e833248325313e8e13a01a4d1f3d3ec49267
 notes:
-- Abgleich und Bildzeichen korrigiert:
-- Grafikzellen mit Bild werden im Abgleich als gefüllt erkannt – die Meldung „zuvor gefüllte Tabellenzellen sind leer“ entfällt.
-- Bildzeichen in Kreuztabellen vergleichen mit dem Datensatz der jeweiligen Grafikzelle (kein falsches Ausrufezeichen mehr).
-- Duplizierte Produkte erzeugen keine Tabellenbefunde mehr (der gespeicherte Tabellenbestand gehört nur noch zu seinem eigenen Rahmen).
+- Aufzeichnung für träges Rückgängig und langsamen Start:
+- Das Protokoll zeichnet jeden Schritt der Rückgängig-Liste auf (neuer Schritt, Rückgängig, Wiederholen) und wie lange InDesign dabei beschäftigt war.
+- Ändert eine PubliX-Hintergrundaufgabe das Dokument, steht sie mit Namen im Protokoll.
+- Die Startschritte (letztes Projekt öffnen, Quelle laden) stehen mit Dauer im Protokoll.
