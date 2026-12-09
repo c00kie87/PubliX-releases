@@ -1,23 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.146
+version: 0.8.147
 date: 2026-12-09
 host: 21 22
-commit: e88b606ad43e1e99f8b5192ed629e900c1bc89cd
-mac.version: 0.8.146
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-mac.zip
-mac.sha512: 9fbade862e0e10d26d3839ac75f4a6424d39d6b47402483bbbf7a8d13c9f13949bf8a5b42d6ac4913611e45c5b1b3e3abd673268cc13807acd82a3b4dffcd0cc
-win.version: 0.8.146
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-win.zip
-win.sha512: 3bb48796c2fbbe99e7a7cdae8cb106693cbf941f9237ec0b86d8c256106957b0bba9313cd8c2201793bc1e9c9159d5d587e00e672ece3c976ce8858bc9775859
-mac.22.version: 0.8.146
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-mac-id22.zip
-mac.22.sha512: b8a719e38d82d21768d9aca1354712bacb86b1d430a628543aa8224c17075b47098bbc868d5f901d64b3c746319601ff50ee97f552ccda61a3d041a75ff1a853
-win.22.version: 0.8.146
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-win-id22.zip
-win.22.sha512: 9a2bcf9b71ea1aab0cb114d6991f49e6486eb5d9b829bcc9159525b7f805e2b54b3b201bd692032163933c0934094f13ee1909cc1bc05f224b545453d5013c2a
+commit: bb9aafdee3c96f6536bdcd24a795a965f6f43f57
+mac.version: 0.8.147
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-mac.zip
+mac.sha512: 28ed270836166637d00e7ed56a3b68994aa8e6cbc388827367500a990d356fbecb469e661576464fb0c3b5f8ecd9bb545401440457676a0b0dcd5341d4881f22
+win.version: 0.8.147
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-win.zip
+win.sha512: 34d08cdbf7d52abd5525d085e6209f4b557ebe6854913c2c0de8e1180a72fcf95f6f2add820ab93e6fad91ada1d31ad33fa1267219e81ab057a4479c8f3e6e8a
+mac.22.version: 0.8.147
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-mac-id22.zip
+mac.22.sha512: aef61850383a8c10c87a0bc01ee9c859a9c071210c2e808b84a666460b9a8bbe595cacf83ab4a63289d2870d0d874f5fa4f7225ff7f6c99dc64ca75e244a1dfb
+win.22.version: 0.8.147
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-win-id22.zip
+win.22.sha512: edb54eb4b82d3fd7a765866c8b745ab4e8407e2bbbde42fc36778ec81e5d5a468c973881e9ccecf4423ff9c3823f3940e09e5e552a8ea1c9eb7c6724f410367c
 notes:
-- Grafikzellen in Tabellen:
-- Grafikzellen mit zugewiesenem Bildfeld werden beim Automatisieren wieder befüllt (in Kreuztabellen mit dem Bild des passenden Datensatzes).
-- Alt + Doppelklick in der Datentabelle weist das Bildfeld markierten Grafikzellen zu, statt einen neuen Rahmen anzulegen.
-- Das Protokoll nennt für jede übersprungene Grafikzelle den Grund.
+- Grafikzellen und Templates:
+- Der Rahmen in einer Grafikzelle wird über InDesigns eigenen Zugriff ermittelt – Grafikzellen mit Bildfeld werden befüllt.
+- Wird ein Template ohne Datensatz zur Bearbeitung auf die Seite gezogen, werden Textrahmen mit Übersatz auf ihren Inhalt vergrößert.
