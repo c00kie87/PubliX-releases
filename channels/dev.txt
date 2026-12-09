@@ -1,22 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.147
+version: 0.8.148
 date: 2026-12-09
 host: 21 22
-commit: bb9aafdee3c96f6536bdcd24a795a965f6f43f57
-mac.version: 0.8.147
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-mac.zip
-mac.sha512: 28ed270836166637d00e7ed56a3b68994aa8e6cbc388827367500a990d356fbecb469e661576464fb0c3b5f8ecd9bb545401440457676a0b0dcd5341d4881f22
-win.version: 0.8.147
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-win.zip
-win.sha512: 34d08cdbf7d52abd5525d085e6209f4b557ebe6854913c2c0de8e1180a72fcf95f6f2add820ab93e6fad91ada1d31ad33fa1267219e81ab057a4479c8f3e6e8a
-mac.22.version: 0.8.147
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-mac-id22.zip
-mac.22.sha512: aef61850383a8c10c87a0bc01ee9c859a9c071210c2e808b84a666460b9a8bbe595cacf83ab4a63289d2870d0d874f5fa4f7225ff7f6c99dc64ca75e244a1dfb
-win.22.version: 0.8.147
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.147/publix-0.8.147-win-id22.zip
-win.22.sha512: edb54eb4b82d3fd7a765866c8b745ab4e8407e2bbbde42fc36778ec81e5d5a468c973881e9ccecf4423ff9c3823f3940e09e5e552a8ea1c9eb7c6724f410367c
+commit: 9972261b1aea76f0894fa7be581c424627b21c5c
+mac.version: 0.8.148
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-mac.zip
+mac.sha512: 2b22eb261faddbae6c70f286818c6ba77d00a38ed4405b4a7f508b7f080b29f47ccfd013f2408c5a3da431d1373e6c1a37650f336bce919026442c377d1440c6
+win.version: 0.8.148
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-win.zip
+win.sha512: 3ac55dfd10f5e975fa4d114e1159ac863035aca74a59ede93a327abd2df8fc2f36e010795dadaed339463bcd3f7cec51678b1d37d5c6db2414dd55158639ce9c
+mac.22.version: 0.8.148
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-mac-id22.zip
+mac.22.sha512: 3b3e3e5e5d2483b5d20af13e3f8e6461a72407d9ca6cbd284155349fc3294d4801882e83d1ea15fe3f491b1e6a59ebd855408e02f152f558fad61ef71ea31a97
+win.22.version: 0.8.148
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.148/publix-0.8.148-win-id22.zip
+win.22.sha512: 1d1285a28fb773679de56f2a42f0e4dbd54aa4f281481cd5055248dea49358662ee23bb17861527d4671ed1d7730ad067a66206d14b50590133f5c4c70cae61b
 notes:
-- Grafikzellen und Templates:
-- Der Rahmen in einer Grafikzelle wird über InDesigns eigenen Zugriff ermittelt – Grafikzellen mit Bildfeld werden befüllt.
-- Wird ein Template ohne Datensatz zur Bearbeitung auf die Seite gezogen, werden Textrahmen mit Übersatz auf ihren Inhalt vergrößert.
+- Grafikzellen, Templates und Projektprüfung:
+- Bilder in Grafikzellen (und anderen Rahmen ohne eigenen Druckbogen) werden direkt eingesetzt statt per Skript.
+- Beim Einsetzen eines Templates zur Bearbeitung werden Textrahmen mit Übersatz zuverlässig erkannt und vergrößert.
+- Die Projektprüfung nennt fehlende Felder mit lesbarem Namen, gesammelt je Konfiguration, und weist darauf hin, dass das kein Fehler sein muss.
