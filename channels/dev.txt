@@ -1,25 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.150
+version: 0.8.151
 date: 2026-12-09
 host: 21 22
-commit: fe24b215b53684dd2d4b6fa50a5d5285b040efec
-mac.version: 0.8.150
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.150/publix-0.8.150-mac.zip
-mac.sha512: 98239e020b7abaa37637c68158c9ee1ee2ba95563828a6ed9e97499f601d2e37a44aa695f983b5f7c1bc33e0ec1ec421b288209071c35109a4e932fa68235ffd
-win.version: 0.8.150
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.150/publix-0.8.150-win.zip
-win.sha512: ff18df7770d5ea922f12a2f740909b3369102bb57073ea654657439a431f225277e5f9b79991bc288129704509d5d2cd1501f32fe4db475d3a48407368e6337d
-mac.22.version: 0.8.150
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.150/publix-0.8.150-mac-id22.zip
-mac.22.sha512: 326f90d732c9d61c29f9e326c54cb0c769519b12c0a4a6c30376e74b290a927b8ffc763265a3c780e228fa96e27dd88f5be41a073188b071e2a7681cbf4650b8
-win.22.version: 0.8.150
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.150/publix-0.8.150-win-id22.zip
-win.22.sha512: 7c2eda04886965aaae8f1c2c051d5a60007e0d0191b4e40f674049d1895b7e07cc1cf0b84a50378f1f67c44af6ebda203bf628708a9ec91f4e0048f4e94b4c9e
+commit: da122807f9518f4b1c51100d516f4f0cebfc4e3c
+mac.version: 0.8.151
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-mac.zip
+mac.sha512: b559f4e001950f940002b04e48c34485b023333dbc5d4ba940cb01a4da266245923317de3adc51017d36211e6c464d03286420ce92d7712120c0854a9f97d2f4
+win.version: 0.8.151
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-win.zip
+win.sha512: 3d46e702a98f01dc36fafca7358c20fc43c2d41e9d7f83e078c9133bda496427edc8b3d5ad3f3378bb226abe0e4fafc5cc46ef9f5c9d7160490225fb4ab38028
+mac.22.version: 0.8.151
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-mac-id22.zip
+mac.22.sha512: b79afb11e71d0c30a3b56d9867626386f1dac72f9f2a5e6d39c3210cc533e0e0e9ecc32fa9538e0803d8ade431927ddd684d0da4d4c6c76844d88a8f96dde4e5
+win.22.version: 0.8.151
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.151/publix-0.8.151-win-id22.zip
+win.22.sha512: b90ff6fc4ed1bff9d8ec85758bb7355076b0d227a79359dc722880c46bf5e3fe96532abc964c7c8afa4f93099c99b8f409ab50ca5d5bb87ee0a92a97748ddd55
 notes:
-- Produktansicht, Bildzeichen, sicheres Rückgängig:
-- Neue Palette „Produktansicht“: Suche über alle Werte, Datensätze nach Gruppierung oder einzeln, alle Felder je Tabelle mit Status, Bilder als Vorschau. Folgt der Auswahl in Dokument und Datenquelle; Doppelklick zeigt die Stelle im Dokument, Alt + Doppelklick weist das Feld zu.
-- „Produktvorschau“ heißt jetzt „Seitenbelegung“ und gilt nur für feste Seitenplätze; die technische Palette „Dokument“ ist nicht mehr im Menü.
-- Bildrahmen und Grafikzellen zeigen laufend ein Statuszeichen: Haken = Bild geladen und aktuell, Ausrufezeichen = Ersatzbild oder Wert geändert, Kreuz = Bild fehlt.
-- Die Tabellenprüfung meldet Grafikzellen mit Bild nicht mehr fälschlich als „zuvor gefüllt, jetzt leer“.
-- Nach Rückgängig ändert PubliX im Hintergrund nichts mehr am Dokument, solange Wiederholen möglich ist; langsame Hintergrundaufgaben stehen im Protokoll.
+- Abgleich und Bildzeichen korrigiert:
+- Grafikzellen mit Bild werden im Abgleich als gefüllt erkannt – die Meldung „zuvor gefüllte Tabellenzellen sind leer“ entfällt.
+- Bildzeichen in Kreuztabellen vergleichen mit dem Datensatz der jeweiligen Grafikzelle (kein falsches Ausrufezeichen mehr).
+- Duplizierte Produkte erzeugen keine Tabellenbefunde mehr (der gespeicherte Tabellenbestand gehört nur noch zu seinem eigenen Rahmen).
