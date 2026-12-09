@@ -1,22 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.153
+version: 0.8.154
 date: 2026-12-09
 host: 21 22
-commit: 43756fef6902f061585d7f5b22cb2ced56158c74
-mac.version: 0.8.153
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.153/publix-0.8.153-mac.zip
-mac.sha512: cee66c357e1d64e1a86f6a5a0dad2f33db78802392872ddc7ec2a51d071b85955c5e9cf789b46f72ec96185b58a2ef25fe33636e97b843145d66017e411e9058
-win.version: 0.8.153
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.153/publix-0.8.153-win.zip
-win.sha512: 40e5ce6e128aeed35205d73135327ef9c62f08a88e16df10144389da3fbe65d05298a7b52e7738c4d1497c7e6d3df170b840bc06e6dea593a0ce0f933c9cbe26
-mac.22.version: 0.8.153
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.153/publix-0.8.153-mac-id22.zip
-mac.22.sha512: 43a8560d7abcc3fdbd64a81c6eed898aa0cf46ec084ad2de89caeec72936ba5e23a02d2cdab9f4818833403fb729419705b3ddd38e2fc2a8da95d50d21c76dd1
-win.22.version: 0.8.153
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.153/publix-0.8.153-win-id22.zip
-win.22.sha512: 718c82011211af14d08b413cafce41ec660c5575c4eaed8c3701e2a99410d959aa44ebb934d8b693c9b12e8d4975b63868554f4794ae2573f89e290008611a4f
+commit: 1bd26f2d7777b7f04febee1841983bfeced055b1
+mac.version: 0.8.154
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-mac.zip
+mac.sha512: 4925486da14ce9bf84d9b14eebc6910385f7f322afbd76f4f2ef6d7b66c747ce4e67c9fa1785f8808732339d75e2a394bcc5211fa3b69703c34ce812c699bc70
+win.version: 0.8.154
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-win.zip
+win.sha512: 11376478bac2d99c51335b993eaf7ca2a9e4257f84376ba399cbb924e36697bddbd54af66a80cf1cc4daf9ee2de6309c6f2a83cd74c9c6ebc38b3e876eb6d155
+mac.22.version: 0.8.154
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-mac-id22.zip
+mac.22.sha512: 576a2df9f0c84ac6713baa047a2daac810356115ac4f518e067e66f7a00a0f8daee86e2931efdcf18a93cd8e938ee5626b89bc0eff9e2e9d106c89578f37da95
+win.22.version: 0.8.154
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-win-id22.zip
+win.22.sha512: 076eceb247df4b3ca650360dd8f7a55627a8845cae795dd78f3a4d1ff9a0dae34cd7ba3b05cb31f632555f1274a7e1e089fa66d9bbf64067dbe1259737842df8
 notes:
-- Träges Rückgängig und langsamer Start – Ursache behoben:
-- Gelöschte Ausgaben ließen unsichtbare Strukturhüllen (Textabschnitt, Tabelle, Zelle) im Dokument zurück, bei WZ17 über 130 000 Stück für eine Seite. Jede Änderung, jedes Rückgängig und jede Prüfung musste sie mitschleppen.
-- PubliX räumt diese Hüllen jetzt mit den verwaisten Werten weg: einmal beim Öffnen eines Dokuments und nach jeder Ausgabe, in Portionen im Hintergrund (Rückgängig-Schritt „PubliX: Strukturspeicher aufräumen“).
+- Aufräumen beim Öffnen statt im Hintergrund:
+- Unsichtbare Reste früherer Ausgaben entfernt PubliX jetzt einmal beim Öffnen eines Dokuments in einem Zug, bei größeren Mengen mit Fortschrittsbalken (abbrechbar).
+- Das Aufräumen schiebt sich nicht mehr zwischen deine Arbeitsschritte: Rückgängig trifft wieder deine eigene letzte Aktion.
