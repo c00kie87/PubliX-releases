@@ -1,23 +1,24 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.145
-date: 2026-12-07
+version: 0.8.146
+date: 2026-12-09
 host: 21 22
-commit: 5e2c28462e31929c05054135ec21bd383a47cced
-mac.version: 0.8.145
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.145/publix-0.8.145-mac.zip
-mac.sha512: abcae95797fd5e1cf638b5314b7c872754ef681a05ea5921140e07b4bc7004872f72c3b41d691bbcc01df73a5daa9b4784cab89a11568641356569d75bdfac84
-win.version: 0.8.145
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.145/publix-0.8.145-win.zip
-win.sha512: 14e5b5fea80706c251715eb909c4fb1bad81c761dd9d819087bcf0fb3ba65df6a2f2cb9c65840a3e6eddcc871c9ce9eff75692577a86c97d67c51bd671685ad6
-mac.22.version: 0.8.145
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.145/publix-0.8.145-mac-id22.zip
-mac.22.sha512: ba0a319a81c7ce6aea0bea80ebebc018c05247d1998367cfed9d1097668f9e06e7c289690098aad0fe033b2d4f0934bd06bad146bfb3573a089a2371790392d5
-win.22.version: 0.8.145
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.145/publix-0.8.145-win-id22.zip
-win.22.sha512: 8d456f4bfe9056c7bedfabb33deb7b8d624925f5df0e8b418a84a94cb00542ec9273e4aa9658aa259960ffc3c3db0e9f9c28615e2a69ae453fa0393d195e8fd5
+commit: e88b606ad43e1e99f8b5192ed629e900c1bc89cd
+mac.version: 0.8.146
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-mac.zip
+mac.sha512: 9fbade862e0e10d26d3839ac75f4a6424d39d6b47402483bbbf7a8d13c9f13949bf8a5b42d6ac4913611e45c5b1b3e3abd673268cc13807acd82a3b4dffcd0cc
+win.version: 0.8.146
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-win.zip
+win.sha512: 3bb48796c2fbbe99e7a7cdae8cb106693cbf941f9237ec0b86d8c256106957b0bba9313cd8c2201793bc1e9c9159d5d587e00e672ece3c976ce8858bc9775859
+mac.22.version: 0.8.146
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-mac-id22.zip
+mac.22.sha512: b8a719e38d82d21768d9aca1354712bacb86b1d430a628543aa8224c17075b47098bbc868d5f901d64b3c746319601ff50ee97f552ccda61a3d041a75ff1a853
+win.22.version: 0.8.146
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.146/publix-0.8.146-win-id22.zip
+win.22.sha512: 9a2bcf9b71ea1aab0cb114d6991f49e6486eb5d9b829bcc9159525b7f805e2b54b3b201bd692032163933c0934094f13ee1909cc1bc05f224b545453d5013c2a
 notes:
-- Schnellere Feldausrichtung in großen Tabellen:
-- Ob ausgerichtete Zeilen einzeilig bleiben, prüft PubliX jetzt direkt statt per Skript (bisher bis zu 0,4 s je Zeile unter Windows).
-- Nur fragliche Zeilen werden weiterhin per Skript geprüft und bei Bedarf zurückgesetzt.
-signature: 3758755b2e11d142e41ececc0f2b4020d871e512f897109d60c49710e89daf922163c3e6ce71c8adffcb198e4b9e7cf2ddf5f0b6f0bf184d4b1acbd20e67c00a
+- Grafikzellen in Tabellen:
+- Grafikzellen mit zugewiesenem Bildfeld werden beim Automatisieren wieder befüllt (in Kreuztabellen mit dem Bild des passenden Datensatzes).
+- Alt + Doppelklick in der Datentabelle weist das Bildfeld markierten Grafikzellen zu, statt einen neuen Rahmen anzulegen.
+- Das Protokoll nennt für jede übersprungene Grafikzelle den Grund.
+signature: 8df1984f2a1e81cc328dc0b464cddb5ca06594dbd72de5b5bd0c713a2ab218f853a3ea5220ec638eb913110e52a5fdb369324a7822065de261c8ed19a3b7aa07
