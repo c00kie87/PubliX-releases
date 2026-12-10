@@ -1,22 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.155
+version: 0.8.156
 date: 2026-12-10
 host: 21 22
-commit: 2de8534e65abe87b424f0795a5886ab3565fd966
-mac.version: 0.8.155
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-mac.zip
-mac.sha512: 06fc20d6696abcd61ed3cc41b656186d742fa11addf6ee8ca9740e6af04d14f168fe0e75a41b9c13724b995baf600585330d7205564cb61209bee61433051eca
-win.version: 0.8.155
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-win.zip
-win.sha512: 52c17e3071c567c6da6ec5b25df40531bc63b7c8dde066d9df4f9742a60474f9b7790ffaedc37181e2dfc5283fb0f3b2d47cc3fcfd97da6196556afe0d94b571
-mac.22.version: 0.8.155
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-mac-id22.zip
-mac.22.sha512: 33bd74b57769ee98511cec5a389dbdd1a80d780afc35b3c6190c198f7e14e8823c420e9567423dc4ea7e39196e7d1ff941523ad869a472764c13a1a9694b816f
-win.22.version: 0.8.155
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-win-id22.zip
-win.22.sha512: 4625b4d2fde47dcd8dbc9a8c03c29e2b73ed2c419d04d9ee89322b85e1a69ce9046c6f565d8608713893db85158cb7eb0aaed32f55b25bf5f932d4e9109247fd
+commit: f17a3b487be31df9884ef3ba157148882754d061
+mac.version: 0.8.156
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.156/publix-0.8.156-mac.zip
+mac.sha512: 4a55333d701ec2a3686134e104eb2c7d1b075dde3608d85111440cc1a5eaa0125b97e7f0c1221b46965275d27d29b51317114b6ef0ef973ebad11bc03a034831
+win.version: 0.8.156
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.156/publix-0.8.156-win.zip
+win.sha512: 3f5d191dbb122cc4975f659706ba423296a2b42fcbb5d80fd02d2feb36d3f10c756cea6b9705f1253cf6599b8751a264a4972d067f3a7e4cfbc930cba1af8a15
+mac.22.version: 0.8.156
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.156/publix-0.8.156-mac-id22.zip
+mac.22.sha512: 24f1d9fc53df3a2730397e499655039cd3ee61d73dfe497a1281d092841548f71bdb8d1ff656d96b4b76da924693592a74a0754ef7bff7da0c4aa9c301562b16
+win.22.version: 0.8.156
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.156/publix-0.8.156-win-id22.zip
+win.22.sha512: 14879da0e316e7ea1956caf3060288476a9f7f7179f4f30f3de36f44ab21c846ddbdbe95cf4f88960b633077efbeb1121ff70426861d4a3b496047fea243c540
 notes:
-- Bildzeichen in Kreuztabellen: Das Zeichen am Spaltenbild vergleicht jetzt mit dem Datensatz der jeweiligen Grafikzelle (bisher zeigte das zweite Spaltenbild fälschlich „!“).
-- Start: Das Protokoll misst jeden Schritt beim Öffnen des letzten Projekts einzeln.
-signature: 316b8e14f19e03ea45ea1d57b2472836ce9c0a8471618ee1485821f1f1a151fa728a5caa19986755e0059f7f247425d43725dcd9a95aa913112729cd6c000b0d
+- Bilder merken sich beim Laden ihren Datensatz. Das Bildzeichen am zweiten Spaltenbild einer Kreuztabelle vergleicht damit richtig (nach einer neuen Ausgabe).
+- Datenquelle: Platzierte Bildpfade werden jetzt grün markiert (Bildrahmen und Grafikzellen).
+- Start: Die Meldung „Hinweise zur geladenen Quelle“ erscheint je Projekt nur noch einmal, solange sich die Hinweise nicht ändern. „Projekt prüfen“ zeigt sie weiterhin jederzeit.
+signature: e1f369914b7766585cc965c12dec4185119872c09285c04308676f8ab7154c8ee199443d30726f9b94979abd5314dfc28cbb283b4e83b59bfcbb406cdda02902
