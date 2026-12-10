@@ -1,22 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.158
+version: 0.8.159
 date: 2026-12-10
 host: 21 22
-commit: b584832b06335d4d864ac2dad8d4771f63f57324
-mac.version: 0.8.158
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-mac.zip
-mac.sha512: 99c9150a4ccaaf43e6ee6b6da45f3701284a82eb29999c0b8463d2f8e4ec3697c1e6023c3c00061445c263f44b9ffd4a65163104c8bcf0d7a43f1e97eff6bfda
-win.version: 0.8.158
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-win.zip
-win.sha512: 06814a44854e8d988e4885d73f84a3cfc48c0ab73c24e5dc7a953577c4ac5b8ac676ee6cc1fe80903d1f69ad44b7e39bb81d327babec6bf338b989a97fe797ad
-mac.22.version: 0.8.158
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-mac-id22.zip
-mac.22.sha512: 8068ae6b3691a8ab322be92c50431dcd81db2e67ead93c4b7a72c171320abd79da69861352e1712fdb314888a81199763fd2d973e926684b2c212f772fbc5ed9
-win.22.version: 0.8.158
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-win-id22.zip
-win.22.sha512: 73b04c43779a04c3bfd9aa630fb3de8c030f1e14781d9db6edf6d846d9a3da813a091a13f7cd6eee4c2f72bd3af5bc72676aa6128df06cbbf647576be1017597
+commit: 8d6a1d649a046327bb2a5b5d15790390b7d379a3
+mac.version: 0.8.159
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-mac.zip
+mac.sha512: a21e84876cd88ae631b2bfb97aeac8624519f04dc2abe5f8c9f75ba665b5c0237afe275cf84cdb075d2d7723791f78784654c6576515c7e9dd6e7368699ad18a
+win.version: 0.8.159
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-win.zip
+win.sha512: 86f3eb325e234d070e88e659c8ac29085c7b1f17f181ed4246c66f2429154ddb24bd4c39b43ceeb7dbef4ef69b3f0f45183ca460c9ed4bb32106847e63a43d9a
+mac.22.version: 0.8.159
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-mac-id22.zip
+mac.22.sha512: ff091385334ac437fdf3339c01c4843dd5a23e92cbe9d992f3b1f8f2493ec14d0821abcb1af9f39f10e638a8958457db9c19e4c529151204ff89f3dc482a23cd
+win.22.version: 0.8.159
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-win-id22.zip
+win.22.sha512: 052ce78c962d5f553982e01bbe094f88114016bb5289121e973494bfc2fcbb4ccdf018509f832d1c12619014ec7933912eeb4880d089c8381eabcdf061cd13a5
 notes:
-- Fehlersuche Filter in der Datenquelle (Hänger nach „OK“):
-- Das Protokoll zeichnet jeden Schritt nach „OK“ im Filter auf (Bedingungen, Trefferzahl, Neuzeichnen) und danach den Beginn jeder Hintergrundaufgabe. So lässt sich die Stelle eines Hängers benennen.
-- Projektprüfung beim Start: Das Protokoll unterscheidet jetzt „Hinweise schon gesehen (keine Meldung)“.
+- Filter in der Datenquelle:
+- „Filter aufheben“ setzt alle Eingaben im Filterfenster zurück. Gespeicherte Filter bleiben erhalten.
+- Der aktive Filter steht im Klartext in der Statuszeile der Datenquelle, z. B. „Filter aktiv: BNr beginnt mit „41“ – 268 von 4 443“. Das Filterfenster zeigt oben, welcher Filter gerade aktiv ist oder dass keiner aktiv ist.
+- Fehlersuche Hänger im Filterfenster: Das Protokoll zeichnet jede Eingabe im Fenster auf.
