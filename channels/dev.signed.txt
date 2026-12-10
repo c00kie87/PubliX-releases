@@ -1,21 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.165
+version: 0.8.167
 date: 2026-12-10
 host: 21 22
-commit: e963f1258f4e296c3e1c337bb2a75ffd4745aefe
-mac.version: 0.8.165
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-mac.zip
-mac.sha512: da6e51deb70dfbc2aecdd7140f0689323cb2f0e3a9a291b5e0f4140e18d4fd7cbaff2b4be061e2e0e2bf3250a378852891c39d93019558d7639d578772497233
-win.version: 0.8.165
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-win.zip
-win.sha512: aeff40f14a268457630b85c45cae3177b6d72d30b5fe06f6e282b7ab0c40ebada3c58ffc22791d14feb5e9c1f3cfe409b85781d670137b31c27b253bd54385ac
-mac.22.version: 0.8.165
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-mac-id22.zip
-mac.22.sha512: 36fbca7feb9ee3447b239063a6750b3dc0a6ff1e3876a3e376478ea1e278678547257b58afe65960020bebf1ef51798d5e4e843d5ee87b6204efb636ba07fcbb
-win.22.version: 0.8.165
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-win-id22.zip
-win.22.sha512: ad80af90438c721cdab9d8a82cb027cfa1ddda4646c22083633d6542b292a1ad7b710978c6108aa31c7228a6db68078527ef1cde8856d36019c8bf4edcbcc641
+commit: cd65c4f51f9f6779f961c9206a7f7ca66fb60abc
+mac.version: 0.8.167
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-mac.zip
+mac.sha512: a7a0ed0772756e6ac9e2f9a60f361fc9703b171092c40fabc29e7e8e4b35505b8c390b36e9e4f0abdd6fed722a375ffda6782d75beab348b9fd8ced0141dd7f1
+win.version: 0.8.167
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-win.zip
+win.sha512: 43e2cac933d34598b6367d5ef0d5f4a7cc00a7498c1da7f8564d6e923f87424c91e87bc2629921f10336d284374b777235e5c30d67ca538160fb4788d98a37de
+mac.22.version: 0.8.167
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-mac-id22.zip
+mac.22.sha512: 2cc3d7e07bb453b03ce1ea7df10f2973eeeebb6754574226046fda9739e4300042d8312161028947645448e032804e148f447d8aeb195255aafb5e31b7654902
+win.22.version: 0.8.167
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-win-id22.zip
+win.22.sha512: b35bb27e7dccc92c2bc0e25eddee11c6b26232194a27c0aedd58b2032a07e91e3ab4464b7f10bd346ec4bdebb687fbbdf3079f61146e73458a879c3a0a230a5c
 notes:
-- Datenquelle unter Windows: Rechtsklick auf einen Feldkopf stürzt nicht mehr ab. Ursache war der Menüeintrag „Verschiedene Werte ermitteln“, der intern falsch angemeldet war.
-signature: 4f52c17c51b0035eae390b32dc3ea72f50dbafb0b7c6c9e67cfd7a8c83c8c9135438256cae63ff3771a81e5f6afc4e17ccf2efdf982528f972a63dca10b44302
+- Konfiguration wächst mit: Beim Quellwechsel ergänzt PubliX Ersetzungen, Feldoptionen und weitere Einstellungen Eintrag für Eintrag, nichts wird überschrieben. Einstellungen früherer Quellen werden einmalig zurückgeholt.
+- Bildzeichen: bei aktivem Filter in der Datenquelle kein falsches „!“ mehr.
+- „Diagnose senden“ nimmt Projektdatei und Konfiguration mit (ohne Quelldaten).
+signature: 8695574bb99149d44087b262672c27b0a7d1a0446fe86741220e91c75bef36c91fef10bb1c7c69426634297c3fd539405351db90ec432d86443f81b84b72dd05
