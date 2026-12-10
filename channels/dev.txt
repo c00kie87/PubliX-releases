@@ -1,22 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.161
+version: 0.8.162
 date: 2026-12-10
 host: 21 22
-commit: f4945c498f0a3abf5671c8212bfa789ef50c505b
-mac.version: 0.8.161
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.161/publix-0.8.161-mac.zip
-mac.sha512: c4ce8b329649ec181e17cbacd3b55c1d6f0425d51bedc8153921d21baa9adefa690a601ead727d2c09675ceea7ed4c9de1b0c008695a4b654a6a17669fde9a7b
-win.version: 0.8.161
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.161/publix-0.8.161-win.zip
-win.sha512: bf7f38d0e89601fdfde554af7546d5333168da5d4b11341d195a7b18965aa438485cc3403680e670a109057c099ba38ebc6b035bab0340092af1ccec50820c8d
-mac.22.version: 0.8.161
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.161/publix-0.8.161-mac-id22.zip
-mac.22.sha512: eef2b9bd955b6b9bcbb7e56c58a730eb62d6ed5b602d04040250146d5010205e6513f43a8ced5da46b902c1138e1d669487f0d5efc5b27c5ad8a72f47a4f27fe
-win.22.version: 0.8.161
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.161/publix-0.8.161-win-id22.zip
-win.22.sha512: ccf80b96acfdf010dc6c373b4e41c56be49692feb96508ce5c622436a5d359eb0b85302cedc185dee2c75ca6ea471519de77d4e8fe48004eb0587e552154421a
+commit: 5c56c8162cdcfa990484f9e8c301ed25c782bbb3
+mac.version: 0.8.162
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.162/publix-0.8.162-mac.zip
+mac.sha512: 1befa1ceee697efa185f73f4ac17dcb4ef209b779379f68d6e194804a7da225d57535baf865ab295d8923251509aab40643dac4d031b9c1136339c4aa981b080
+win.version: 0.8.162
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.162/publix-0.8.162-win.zip
+win.sha512: 78d7732dd3ad94dba3eb097ecea6573fb7b79b8510bcd812e2611de5704c2c38ef699debd882ebc5b461d92500edc87c14112f0f5830accf2d301332400a020e
+mac.22.version: 0.8.162
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.162/publix-0.8.162-mac-id22.zip
+mac.22.sha512: 8d4b739b56ef48391aa4833a3ecd8a2a69bc74e83a5b816cdfc70c1e1c6cee635c91137de84fe2b500d039a8ab221f183a88a1d73022da6c1c2f3a606a35b9c4
+win.22.version: 0.8.162
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.162/publix-0.8.162-win-id22.zip
+win.22.sha512: e67d519c16304a0ce84e6c8b4a47c9457df25bc3ca706bb7f50abb6c4e2e76af631a1666094694b0c2f4c246ef32fd87edf752e544e3fe01f155222154d326c3
 notes:
-- Filterfenster hängt nicht mehr:
-- Nach „Filter aufheben“ reagierte das Filterfenster beim nächsten Öffnen nicht mehr auf „OK“, und InDesign blieb hängen. Ursache: Der OK-Knopf blieb intern „gedrückt“. Das ist behoben.
-- Dasselbe Muster beim Wechsel der Reiter in den Feldoptionen ist ebenfalls korrigiert.
+- Feldoptionen:
+- Eine Änderung aus 0.8.161 am Wechsel der Reiter in den Feldoptionen ist zurückgenommen. Sie steht im Verdacht, den Absturz beim Öffnen der Feldoptionen verursacht zu haben.
+- Das Protokoll zeichnet das Öffnen der Feldoptionen jetzt Schritt für Schritt auf.
+- Die Korrektur am Filterfenster („Filter aufheben“) bleibt erhalten.
