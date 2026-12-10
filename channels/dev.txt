@@ -1,23 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.159
+version: 0.8.160
 date: 2026-12-10
 host: 21 22
-commit: 8d6a1d649a046327bb2a5b5d15790390b7d379a3
-mac.version: 0.8.159
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-mac.zip
-mac.sha512: a21e84876cd88ae631b2bfb97aeac8624519f04dc2abe5f8c9f75ba665b5c0237afe275cf84cdb075d2d7723791f78784654c6576515c7e9dd6e7368699ad18a
-win.version: 0.8.159
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-win.zip
-win.sha512: 86f3eb325e234d070e88e659c8ac29085c7b1f17f181ed4246c66f2429154ddb24bd4c39b43ceeb7dbef4ef69b3f0f45183ca460c9ed4bb32106847e63a43d9a
-mac.22.version: 0.8.159
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-mac-id22.zip
-mac.22.sha512: ff091385334ac437fdf3339c01c4843dd5a23e92cbe9d992f3b1f8f2493ec14d0821abcb1af9f39f10e638a8958457db9c19e4c529151204ff89f3dc482a23cd
-win.22.version: 0.8.159
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.159/publix-0.8.159-win-id22.zip
-win.22.sha512: 052ce78c962d5f553982e01bbe094f88114016bb5289121e973494bfc2fcbb4ccdf018509f832d1c12619014ec7933912eeb4880d089c8381eabcdf061cd13a5
+commit: f93fe10004cbb48df78e1c378ce8684687b09eb6
+mac.version: 0.8.160
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.160/publix-0.8.160-mac.zip
+mac.sha512: 3456ffec8606ada3d8006e826bc285c148adb77e61e689820dc3eeacd1cf6a8c581df396375a57fcf8710aeed94a074f8cb9fee9b85e0b95dab00a66b707b529
+win.version: 0.8.160
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.160/publix-0.8.160-win.zip
+win.sha512: bf9c7f0439ccda9f64ec747b35cb01a2d6e31dc261a96901e80f7220691fbb78998737a64edfefde3a7fc3e7817eb18469f74b18a5f140ab6b5b009b8c641fbb
+mac.22.version: 0.8.160
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.160/publix-0.8.160-mac-id22.zip
+mac.22.sha512: 77e1975ba218a873b9f5f9a556b594f521d198d1c64d01f1658f7aa075a47713006685fe83b796e8ba82109fc7fe336ceafd1c6f2052b4752d7d1f3a32e21261
+win.22.version: 0.8.160
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.160/publix-0.8.160-win-id22.zip
+win.22.sha512: c6527cae027d00301b4b2ea5cacd0f740c253fefb81b98fe0c1107d2762b3ea59bcb1145823583302dda5a4ff37d7024b0fec852bbb5cb89ef5fc42aaa7cd24d
 notes:
-- Filter in der Datenquelle:
-- „Filter aufheben“ setzt alle Eingaben im Filterfenster zurück. Gespeicherte Filter bleiben erhalten.
-- Der aktive Filter steht im Klartext in der Statuszeile der Datenquelle, z. B. „Filter aktiv: BNr beginnt mit „41“ – 268 von 4 443“. Das Filterfenster zeigt oben, welcher Filter gerade aktiv ist oder dass keiner aktiv ist.
-- Fehlersuche Hänger im Filterfenster: Das Protokoll zeichnet jede Eingabe im Fenster auf.
+- Updates erscheinen sofort:
+- PubliX liest den Update-Kanal jetzt so, dass eine neue Version sofort angeboten wird. Bisher konnte es nach einer Veröffentlichung einige Minuten dauern.
+- Enthält außerdem alles aus 0.8.159 (Filter aufheben setzt Eingaben zurück, aktiver Filter im Klartext, Protokoll des Filterfensters).
