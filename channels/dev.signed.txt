@@ -1,23 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.154
-date: 2026-12-09
+version: 0.8.155
+date: 2026-12-10
 host: 21 22
-commit: 1bd26f2d7777b7f04febee1841983bfeced055b1
-mac.version: 0.8.154
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-mac.zip
-mac.sha512: 4925486da14ce9bf84d9b14eebc6910385f7f322afbd76f4f2ef6d7b66c747ce4e67c9fa1785f8808732339d75e2a394bcc5211fa3b69703c34ce812c699bc70
-win.version: 0.8.154
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-win.zip
-win.sha512: 11376478bac2d99c51335b993eaf7ca2a9e4257f84376ba399cbb924e36697bddbd54af66a80cf1cc4daf9ee2de6309c6f2a83cd74c9c6ebc38b3e876eb6d155
-mac.22.version: 0.8.154
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-mac-id22.zip
-mac.22.sha512: 576a2df9f0c84ac6713baa047a2daac810356115ac4f518e067e66f7a00a0f8daee86e2931efdcf18a93cd8e938ee5626b89bc0eff9e2e9d106c89578f37da95
-win.22.version: 0.8.154
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.154/publix-0.8.154-win-id22.zip
-win.22.sha512: 076eceb247df4b3ca650360dd8f7a55627a8845cae795dd78f3a4d1ff9a0dae34cd7ba3b05cb31f632555f1274a7e1e089fa66d9bbf64067dbe1259737842df8
+commit: 2de8534e65abe87b424f0795a5886ab3565fd966
+mac.version: 0.8.155
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-mac.zip
+mac.sha512: 06fc20d6696abcd61ed3cc41b656186d742fa11addf6ee8ca9740e6af04d14f168fe0e75a41b9c13724b995baf600585330d7205564cb61209bee61433051eca
+win.version: 0.8.155
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-win.zip
+win.sha512: 52c17e3071c567c6da6ec5b25df40531bc63b7c8dde066d9df4f9742a60474f9b7790ffaedc37181e2dfc5283fb0f3b2d47cc3fcfd97da6196556afe0d94b571
+mac.22.version: 0.8.155
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-mac-id22.zip
+mac.22.sha512: 33bd74b57769ee98511cec5a389dbdd1a80d780afc35b3c6190c198f7e14e8823c420e9567423dc4ea7e39196e7d1ff941523ad869a472764c13a1a9694b816f
+win.22.version: 0.8.155
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.155/publix-0.8.155-win-id22.zip
+win.22.sha512: 4625b4d2fde47dcd8dbc9a8c03c29e2b73ed2c419d04d9ee89322b85e1a69ce9046c6f565d8608713893db85158cb7eb0aaed32f55b25bf5f932d4e9109247fd
 notes:
-- Aufräumen beim Öffnen statt im Hintergrund:
-- Unsichtbare Reste früherer Ausgaben entfernt PubliX jetzt einmal beim Öffnen eines Dokuments in einem Zug, bei größeren Mengen mit Fortschrittsbalken (abbrechbar).
-- Das Aufräumen schiebt sich nicht mehr zwischen deine Arbeitsschritte: Rückgängig trifft wieder deine eigene letzte Aktion.
-signature: 6c5bd6f3b3e7cd314f492e23afb8df70a1c732d79dbc397e61e369d363aa32f9e2fd6122f149f10911ce666284a98db7711a878b03cd927f5174b92e98800406
+- Bildzeichen in Kreuztabellen: Das Zeichen am Spaltenbild vergleicht jetzt mit dem Datensatz der jeweiligen Grafikzelle (bisher zeigte das zweite Spaltenbild fälschlich „!“).
+- Start: Das Protokoll misst jeden Schritt beim Öffnen des letzten Projekts einzeln.
+signature: 316b8e14f19e03ea45ea1d57b2472836ce9c0a8471618ee1485821f1f1a151fa728a5caa19986755e0059f7f247425d43725dcd9a95aa913112729cd6c000b0d
