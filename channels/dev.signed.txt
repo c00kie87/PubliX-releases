@@ -1,23 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.164
+version: 0.8.165
 date: 2026-12-10
 host: 21 22
-commit: 21a38929669c80efc767ab6d6c002ea7b3dec01b
-mac.version: 0.8.164
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.164/publix-0.8.164-mac.zip
-mac.sha512: 3017636d36525279184ce63d67269e339f21d2692990c2b1454971c1d6795d3ad694f0fcc1bffd9f851e281fc7396d4e4049d5af2d3c48a33ec16736f35ad20d
-win.version: 0.8.164
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.164/publix-0.8.164-win.zip
-win.sha512: 90dffcbfd2e1edb1feb65f0a7dcd74e755d5d262910e58c2783e857c622156a04547f28a6e925a9b60dd58393693a87cc3051ef7a9ec7080b1de71f49e8bc8e1
-mac.22.version: 0.8.164
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.164/publix-0.8.164-mac-id22.zip
-mac.22.sha512: 71b812a0098d8a6fb91fa29bee285e2fe6b3fbc8a19950ace8c9b185b5438f8ec9433b13036b85d6bf06a74c1fd949bb594eb8df4fa7fff29226372dac367b30
-win.22.version: 0.8.164
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.164/publix-0.8.164-win-id22.zip
-win.22.sha512: fdb2fa8506b4a61a7239175c2cfc8ceae0f164f895c67b0b9b8840d92136b3c8db41921a83305045b021622656ace70ae7b21345f330291269f39f9edbee53e6
+commit: e963f1258f4e296c3e1c337bb2a75ffd4745aefe
+mac.version: 0.8.165
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-mac.zip
+mac.sha512: da6e51deb70dfbc2aecdd7140f0689323cb2f0e3a9a291b5e0f4140e18d4fd7cbaff2b4be061e2e0e2bf3250a378852891c39d93019558d7639d578772497233
+win.version: 0.8.165
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-win.zip
+win.sha512: aeff40f14a268457630b85c45cae3177b6d72d30b5fe06f6e282b7ab0c40ebada3c58ffc22791d14feb5e9c1f3cfe409b85781d670137b31c27b253bd54385ac
+mac.22.version: 0.8.165
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-mac-id22.zip
+mac.22.sha512: 36fbca7feb9ee3447b239063a6750b3dc0a6ff1e3876a3e376478ea1e278678547257b58afe65960020bebf1ef51798d5e4e843d5ee87b6204efb636ba07fcbb
+win.22.version: 0.8.165
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.165/publix-0.8.165-win-id22.zip
+win.22.sha512: ad80af90438c721cdab9d8a82cb027cfa1ddda4646c22083633d6542b292a1ad7b710978c6108aa31c7228a6db68078527ef1cde8856d36019c8bf4edcbcc641
 notes:
-- Rechtsklick in der Datenquelle unter Windows:
-- Das Kontextmenü der Datenquelle wird unter Windows anders geöffnet. Damit soll der Absturz beim Rechtsklick auf einen Spaltenkopf behoben sein.
-- „Diagnose senden“ nimmt jetzt auch die jüngsten Absturzberichte von InDesign mit. So lässt sich die Absturzstelle genau bestimmen.
-signature: 90a23df2546ae34fbfb99eb65e857f5321d9b14b77964c468315db3630eec89725ce09c2edf0d8f1c5d741389af6243dddb33f6175b0808d96532017881c3e0e
+- Datenquelle unter Windows: Rechtsklick auf einen Feldkopf stürzt nicht mehr ab. Ursache war der Menüeintrag „Verschiedene Werte ermitteln“, der intern falsch angemeldet war.
+signature: 4f52c17c51b0035eae390b32dc3ea72f50dbafb0b7c6c9e67cfd7a8c83c8c9135438256cae63ff3771a81e5f6afc4e17ccf2efdf982528f972a63dca10b44302
