@@ -1,24 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.157
+version: 0.8.158
 date: 2026-12-10
 host: 21 22
-commit: efd3130385838471b3c51364e63bcc30d0df5a33
-mac.version: 0.8.157
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.157/publix-0.8.157-mac.zip
-mac.sha512: 1e37cf6c2039bf10726d41fd4303d8268c281cac5cf6aee9a1cee45b0a1b849f69fc0b09a262d3f4bca62d9e7ea1341b297f62f95015c29531cc9bd6ac2ca7de
-win.version: 0.8.157
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.157/publix-0.8.157-win.zip
-win.sha512: d2591d60163bc1006d240095a608e9d269a1eb9a5a8a5a64a935424d062e84ceae17b1d5e1187ccf3faf49f92b23133868597e55f9d733c987afe7cfede6951b
-mac.22.version: 0.8.157
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.157/publix-0.8.157-mac-id22.zip
-mac.22.sha512: 933ce47afe73346c12de9e211762c781f4a7f7543a98c1b1a1c2244aa426cdeda507799b8e5151ec99b1cb3cbd407a35df94e107a295ffbcad3408d14c684082
-win.22.version: 0.8.157
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.157/publix-0.8.157-win-id22.zip
-win.22.sha512: db14f98b5864847f5fcf64a54d4a0e52162d2916e29f0e069094bd07325c1a240f0b9a40496aa92a1793529fb53f6ccdb6e908e819c7371809c0677db7990184
+commit: b584832b06335d4d864ac2dad8d4771f63f57324
+mac.version: 0.8.158
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-mac.zip
+mac.sha512: 99c9150a4ccaaf43e6ee6b6da45f3701284a82eb29999c0b8463d2f8e4ec3697c1e6023c3c00061445c263f44b9ffd4a65163104c8bcf0d7a43f1e97eff6bfda
+win.version: 0.8.158
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-win.zip
+win.sha512: 06814a44854e8d988e4885d73f84a3cfc48c0ab73c24e5dc7a953577c4ac5b8ac676ee6cc1fe80903d1f69ad44b7e39bb81d327babec6bf338b989a97fe797ad
+mac.22.version: 0.8.158
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-mac-id22.zip
+mac.22.sha512: 8068ae6b3691a8ab322be92c50431dcd81db2e67ead93c4b7a72c171320abd79da69861352e1712fdb314888a81199763fd2d973e926684b2c212f772fbc5ed9
+win.22.version: 0.8.158
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.158/publix-0.8.158-win-id22.zip
+win.22.sha512: 73b04c43779a04c3bfd9aa630fb3de8c030f1e14781d9db6edf6d846d9a3da813a091a13f7cd6eee4c2f72bd3af5bc72676aa6128df06cbbf647576be1017597
 notes:
-- Altbestände vollständig synchronisieren – alle Bildarten:
-- Datenquelle, Statuszeichen und Abgleich erfassen jetzt alle Bilder: freie Rahmen, Bilder in Gruppen, verankerte Bilder in Text und Tabellenzellen (auch in verketteten Textrahmen) und Grafikzellen.
-- Auch ältere Ausgaben werden erkannt: PubliX ermittelt den Datensatz eines Bildes aus dem passenden Wert in derselben Zelle, Spalte oder Umgebung. Das Dokument wird dabei nicht verändert.
-- Abgleich: neuer Befund „Bild in der Quelle geändert“ mit geladenem und neuem Wert. „Aus Quelle aktualisieren“ lädt das Bild neu.
-signature: a21572ac69fcf6ed5800ec69b01783dd97407210a939a1fbd7a9768259b1d8fb7271975c2194a36a47331fa0e7d10229aa2d7f53c3e7d1040b7d6bd3d89dc202
+- Fehlersuche Filter in der Datenquelle (Hänger nach „OK“):
+- Das Protokoll zeichnet jeden Schritt nach „OK“ im Filter auf (Bedingungen, Trefferzahl, Neuzeichnen) und danach den Beginn jeder Hintergrundaufgabe. So lässt sich die Stelle eines Hängers benennen.
+- Projektprüfung beim Start: Das Protokoll unterscheidet jetzt „Hinweise schon gesehen (keine Meldung)“.
+signature: 2d24c24191a7f17f812e38be9c342e17cd942659261f200de115c99a9b773d4a5fca4e9a230181715f1e36d12732f4d10724bfab46a183faa9e67eae35cdab0b
