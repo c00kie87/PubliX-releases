@@ -1,26 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.177
+version: 0.8.178
 date: 2026-12-11
 host: 21 22
-commit: b553d5cc9aebec311d5168e72f1ec0e1ef060c30
-mac.version: 0.8.177
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-mac.zip
-mac.sha512: 899a1c8babd05d19670d3fb73df50bc3605512e5d76080f0d61f3bf6a708b6d496c099ad63c99a2ec4bd8faf6d4e60efad3cc61b0e0f0690eb50b5b5a339cdb3
-win.version: 0.8.177
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-win.zip
-win.sha512: d9b4b0c2962d4c0dff8f49ed172c5f773039e44a7c6c114f80cd883df2c2a719c12accc87a00c59c0dff9acb0eabfb9ccb0716444b41a0d06ebcb464eaf7da0f
-mac.22.version: 0.8.177
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-mac-id22.zip
-mac.22.sha512: a29c9a1f70ebc567ddaa73a4e734d25f675ac7542446d18d95e68f815156596586704649d5a627e07cac9e9c48e9d8c0ddd8321ec7bebb0d573371281642ffec
-win.22.version: 0.8.177
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-win-id22.zip
-win.22.sha512: 15024cf8274853694742969bcebf1d082bd9ad24528265b0adbd1462ba285fd46feb1fca67eed537a06edc5fa4c330a13ceb9853f150e56ce2241a2cb92e1b54
+commit: db8e03e0f1b8a1e9737d5e8b9c28fee2ebe27040
+mac.version: 0.8.178
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-mac.zip
+mac.sha512: 49cfe6f66af0c99779d29d8710193d752701492ae6df612d444a04786ca47182003cab29abcc2ed773563732e16d0ad04704d5d247b5692527cb5e69972f4f55
+win.version: 0.8.178
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-win.zip
+win.sha512: cafb7890d724957ca3df01793c6c2db9e53e4ba122449adad1c99853525f287c11e5e2e48e476e127c84d22ddd80e5e5dee4461aeaf78fce4bcd93fddb69c524
+mac.22.version: 0.8.178
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-mac-id22.zip
+mac.22.sha512: f7b2e2e8ed2d26761c2a301f879e410818087b2c05de4b31fde4572aa996c39843467106e8964cc0feba7fa1a8edff9aac505ab8ba83c6fbabef19a0a2f1a7af
+win.22.version: 0.8.178
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-win-id22.zip
+win.22.sha512: cdb0e01f027bc2aebe37e8e157f9b16e6ac9dab9fa9f1ec58d4e5892c483af01bf8defada5357f70926bcfcf3f13b07eaf6c730463a8d25d3cdaf4220ae702b2
 notes:
-- Neu: Zusatzfelder mit Formeln (Art „Formel“) – Bedingungen (WENN … DANN … SONST), Rechnen, Text- und Gruppenfunktionen mit deutschen Namen, z. B. WENN FELD('mVPM') <> '' DANN 'Stk.'. „Einfügen“ bietet alle Funktionen und Felder an; die Vorschau zeigt Schreibfehler. Glossar in der Anleitung.
-- Korrektur: Wechsel zwischen Feldoptionen und Zusatzfeldoptionen erst beim Loslassen der Maus, danach reagieren Klappmenüs wieder zuverlässig.
-- Korrektur: Abgleich von Suchfeld und Feldfilter kann nicht mehr dauerhaft wiederholt werden.
-- Protokoll: Löschen eines Zusatzfeldes mit Dauer.
-- Schneller: Laden der Datenquelle (nach Feldoptionen OK, Zusatzfeld speichern oder löschen, Start) – reguläre Ausdrücke in „Suchen und Ersetzen“ werden nur noch einmal übersetzt, der Suchindex entsteht erst bei der ersten Suche.
-- Korrektur: Die Bibliothek markiert je Rahmen nur noch das Template, aus dem er stammt (auch bei Duplikaten in einem anderen Produkt).
-- Korrektur: Kein falsches „!“ mehr am zweiten Piktogramm – Bildzeichen, Datenquelle und Abgleich vergleichen mit dem Feld, aus dem das Bild tatsächlich geladen wurde.
+- Zusatzfelder: Wer eine Variante bearbeitet (z. B. eine Formel eingibt), schaltet „Textkonsolidierung aktiv“ automatisch ein. Ist sie aus, sagt die Vorschau klar, dass der Wert aus dem Datenfeld kommt.
+- Formeln: FELD('…') findet Felder jetzt auch über ihre Beschriftung aus den Feldoptionen, z. B. FELD('mVPM').
