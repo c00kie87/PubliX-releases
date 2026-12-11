@@ -1,21 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.168
+version: 0.8.169
 date: 2026-12-11
 host: 21 22
-commit: 446528d68ecef70b550342a454c2022cc2689e35
-mac.version: 0.8.168
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-mac.zip
-mac.sha512: 5539f9ead3f71ac89933e475210671aa91eb725bce1a35cb89a4705807801e36501e8edfe52c445d9af2b467f20c40527445639db05e60af6aa20667b6119f25
-win.version: 0.8.168
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-win.zip
-win.sha512: 4b5d9ae0da613cb6b702474d51e1592fad1037462854249cf0e77f067ea19b8f3e5bf6b45dec843c9ac096a0988fde04c1d4cd7c45d88011725502670b76b4c6
-mac.22.version: 0.8.168
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-mac-id22.zip
-mac.22.sha512: 6539fc02c5c9aab3c3474965436979bf1da8140e065620ad06633adf7a5f60752d22b0163473d9be50c6bd87046b1fe393f4bcf7c6fd62405489a6933cf5862a
-win.22.version: 0.8.168
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-win-id22.zip
-win.22.sha512: 41213d923baa2f0d48724954ea6e0e8df59789e2b1074f1d0b544dd3aedcce783b05768f807d4ea5fd73335fa8a1cd9d1ac311f4db8b591024c10519fc94183b
+commit: 2792cea438ffe8300f781b8311d324447c2182a4
+mac.version: 0.8.169
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.169/publix-0.8.169-mac.zip
+mac.sha512: f2164a415122a12f56c7e33ababed156d8175856420eb91b6d5e6eee1bb56133735ac69a66c20f5bd98bb81c8b74fa6be4e3c793e52cabff110ffadc8a7e6c05
+win.version: 0.8.169
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.169/publix-0.8.169-win.zip
+win.sha512: 58f8eea22d70087aa2bfbacef826531d3f66da13f931aa25b3104f5bf5d20b9ab0ecfc2efb881b5fdbae310a311c4c57cf0efed8d0e02e40e968d6a5cd171581
+mac.22.version: 0.8.169
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.169/publix-0.8.169-mac-id22.zip
+mac.22.sha512: 0502cdb2b2c374d399ca2d88c6b5b112ff0c9468b729501f6afd6ddb0998631f2e7920b3133ebf8b3ac04c123e42d7ec3210987e8c79d4a4d36a7bdc1f023592
+win.22.version: 0.8.169
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.169/publix-0.8.169-win-id22.zip
+win.22.sha512: dd87309dfe3ee852d9eec98714684ab55e3d091f86aa21d51ed4f480867d4e8c988ebf8911f7debb2562dae7cc353df30291f8cd6cd57f8644eafe828a62df4f
 notes:
-- Datenquelle: neuer Schalter „Leere Felder zeigen/ausblenden“ (Menü Felder, Spaltenkopf). Zeigt auch Felder ohne Wert, damit ihre Platzhalter vorab ins Template gesetzt werden können.
-signature: be4b45c53fb2522470817808156f00275b1018dadc5fc9b84309559afb4fb0e3284b364299db3075fe383f387b13983bf6fa2f5256e98dd3a124fe26c241ee00
+- „Leere Felder zeigen“ zeigt jetzt auch leere Felder aus verknüpften Tabellen.
+signature: c84ac94d154d02b58db7e07c1284f7fac6757965b4c6ab8a9f2cee64d68dbabde444bb0c198f7c50baf06e96991fd48350aa2be88675e75426465a1c0fbe220c
