@@ -1,22 +1,20 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.167
-date: 2026-12-10
+version: 0.8.168
+date: 2026-12-11
 host: 21 22
-commit: cd65c4f51f9f6779f961c9206a7f7ca66fb60abc
-mac.version: 0.8.167
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-mac.zip
-mac.sha512: a7a0ed0772756e6ac9e2f9a60f361fc9703b171092c40fabc29e7e8e4b35505b8c390b36e9e4f0abdd6fed722a375ffda6782d75beab348b9fd8ced0141dd7f1
-win.version: 0.8.167
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-win.zip
-win.sha512: 43e2cac933d34598b6367d5ef0d5f4a7cc00a7498c1da7f8564d6e923f87424c91e87bc2629921f10336d284374b777235e5c30d67ca538160fb4788d98a37de
-mac.22.version: 0.8.167
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-mac-id22.zip
-mac.22.sha512: 2cc3d7e07bb453b03ce1ea7df10f2973eeeebb6754574226046fda9739e4300042d8312161028947645448e032804e148f447d8aeb195255aafb5e31b7654902
-win.22.version: 0.8.167
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.167/publix-0.8.167-win-id22.zip
-win.22.sha512: b35bb27e7dccc92c2bc0e25eddee11c6b26232194a27c0aedd58b2032a07e91e3ab4464b7f10bd346ec4bdebb687fbbdf3079f61146e73458a879c3a0a230a5c
+commit: 446528d68ecef70b550342a454c2022cc2689e35
+mac.version: 0.8.168
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-mac.zip
+mac.sha512: 5539f9ead3f71ac89933e475210671aa91eb725bce1a35cb89a4705807801e36501e8edfe52c445d9af2b467f20c40527445639db05e60af6aa20667b6119f25
+win.version: 0.8.168
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-win.zip
+win.sha512: 4b5d9ae0da613cb6b702474d51e1592fad1037462854249cf0e77f067ea19b8f3e5bf6b45dec843c9ac096a0988fde04c1d4cd7c45d88011725502670b76b4c6
+mac.22.version: 0.8.168
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-mac-id22.zip
+mac.22.sha512: 6539fc02c5c9aab3c3474965436979bf1da8140e065620ad06633adf7a5f60752d22b0163473d9be50c6bd87046b1fe393f4bcf7c6fd62405489a6933cf5862a
+win.22.version: 0.8.168
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.168/publix-0.8.168-win-id22.zip
+win.22.sha512: 41213d923baa2f0d48724954ea6e0e8df59789e2b1074f1d0b544dd3aedcce783b05768f807d4ea5fd73335fa8a1cd9d1ac311f4db8b591024c10519fc94183b
 notes:
-- Konfiguration wächst mit: Beim Quellwechsel ergänzt PubliX Ersetzungen, Feldoptionen und weitere Einstellungen Eintrag für Eintrag, nichts wird überschrieben. Einstellungen früherer Quellen werden einmalig zurückgeholt.
-- Bildzeichen: bei aktivem Filter in der Datenquelle kein falsches „!“ mehr.
-- „Diagnose senden“ nimmt Projektdatei und Konfiguration mit (ohne Quelldaten).
+- Datenquelle: neuer Schalter „Leere Felder zeigen/ausblenden“ (Menü Felder, Spaltenkopf). Zeigt auch Felder ohne Wert, damit ihre Platzhalter vorab ins Template gesetzt werden können.
