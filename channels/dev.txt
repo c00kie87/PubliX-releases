@@ -1,21 +1,20 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.180
+version: 0.8.181
 date: 2026-12-11
 host: 21 22
-commit: d1e0702e00c2058bd05c80d2324f348e3c6fbef8
-mac.version: 0.8.180
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.180/publix-0.8.180-mac.zip
-mac.sha512: 6c6f31473cf16506f520a9760d44b4d28d70dd43999628f470e4ba13c1ef5b18312b823db94919be5ef70a2b7ad101908229950cbf8d192e3c464f4d661212b0
-win.version: 0.8.180
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.180/publix-0.8.180-win.zip
-win.sha512: a2ca98b4b547ff857e385a5f8c8154aa10a2ffaca8cee825637d8c9cd2de384cc76b232aef79e42eb2fd059b3fc960ad1396efb0121bc1f9f51ed25e4160e522
-mac.22.version: 0.8.180
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.180/publix-0.8.180-mac-id22.zip
-mac.22.sha512: 1006d6fc2624cad1203458ef6ae1e4c3e1b4f881e853cc141592e5c29dfd37b9191bf5ba602cc82db08f6774117fc502d76b0ff2bebe2fd4b50de3a7d9cfbd4c
-win.22.version: 0.8.180
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.180/publix-0.8.180-win-id22.zip
-win.22.sha512: 31d752cedd84b20b371469640d04aa185c03fdd7ef9f12eff2361f1c9f67403808f009c19be7673261198b77fbcd90b4f34895bb56fb4161384f303798997e1c
+commit: 96072558c125e5e9f50e67f837db7c89d3c2a8b3
+mac.version: 0.8.181
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-mac.zip
+mac.sha512: 0498e255d34d3909a49d7f2184b15160ae1408cc1b8a262b80be68bfade36b98b9f047b785fe05813e27df3c0ac9bb32fd43d6b7914cf61193336f2a7b7fc800
+win.version: 0.8.181
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-win.zip
+win.sha512: 554cb156632d5cc5e03bb1be22a27d7a5fe97de2aa903adb92bce9809a4b16fe9a4e014e9f79dba0b6373a76f69ddca1b1225a7bc2314cef4b9702333eefe228
+mac.22.version: 0.8.181
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-mac-id22.zip
+mac.22.sha512: 8e3dd99177ca735fa185ce7a14fcaf64172124365e2f4d89152f744f77215078db776a90a8f9cb9ba0b584362763a1ed6abc9705bb6610ba51e4b624d108ccc1
+win.22.version: 0.8.181
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-win-id22.zip
+win.22.sha512: 2b33bbe49e0c6f45e8ff022033a4b2742ec84046c007d44d618ef7a17857f5f9c61bba6035d6008db929b45633a42f2f84ea8c7f73ca921553d1c2797ce3ce7a
 notes:
-- Windows erhält die Korrekturen aus 0.8.179: Tabellenrahmen exakt an Inhalt, Seitenfluss ohne Kette über ganze Produktgruppen, regulärer Ausdruck mit „^“.
-- „^“ und „$“ in regulären Ausdrücken gelten an jedem Absatz- bzw. Zeilenanfang.
+- Protokoll: die ersten fehlenden Bilder einer Ausgabe stehen mit Wert und Grund im Diagnoseprotokoll (kein Bildordner, Ordner nicht erreichbar oder Datei nicht vorhanden, mit dem gesuchten Ordner).
