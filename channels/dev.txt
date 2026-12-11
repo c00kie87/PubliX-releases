@@ -1,21 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.178
+version: 0.8.179
 date: 2026-12-11
 host: 21 22
-commit: db8e03e0f1b8a1e9737d5e8b9c28fee2ebe27040
-mac.version: 0.8.178
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-mac.zip
-mac.sha512: 49cfe6f66af0c99779d29d8710193d752701492ae6df612d444a04786ca47182003cab29abcc2ed773563732e16d0ad04704d5d247b5692527cb5e69972f4f55
+commit: 4e042d26524bb33197230214d26f58ca6441a6e5
+mac.version: 0.8.179
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.179/publix-0.8.179-mac.zip
+mac.sha512: 7722fb50796b8ef468fc3a8a49cb33b48cec59381dd12ccef69fc46dde53999e33e321bf64d216dbc1ce724e419f93a6d35615af0ffc02cd842930c06969ae0d
 win.version: 0.8.178
 win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-win.zip
 win.sha512: cafb7890d724957ca3df01793c6c2db9e53e4ba122449adad1c99853525f287c11e5e2e48e476e127c84d22ddd80e5e5dee4461aeaf78fce4bcd93fddb69c524
-mac.22.version: 0.8.178
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-mac-id22.zip
-mac.22.sha512: f7b2e2e8ed2d26761c2a301f879e410818087b2c05de4b31fde4572aa996c39843467106e8964cc0feba7fa1a8edff9aac505ab8ba83c6fbabef19a0a2f1a7af
+mac.22.version: 0.8.179
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.179/publix-0.8.179-mac-id22.zip
+mac.22.sha512: d34e8031fd596ffd0fb3eda2aa3d51ba57f56370abaa1e92273b25ae74a2fa5e2a2ee729a0040605a27c002148b8ef8c5dd619b020730553dea1dc21b40984c0
 win.22.version: 0.8.178
 win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.178/publix-0.8.178-win-id22.zip
 win.22.sha512: cdb0e01f027bc2aebe37e8e157f9b16e6ac9dab9fa9f1ec58d4e5892c483af01bf8defada5357f70926bcfcf3f13b07eaf6c730463a8d25d3cdaf4220ae702b2
 notes:
-- Zusatzfelder: Wer eine Variante bearbeitet (z. B. eine Formel eingibt), schaltet „Textkonsolidierung aktiv“ automatisch ein. Ist sie aus, sagt die Vorschau klar, dass der Wert aus dem Datenfeld kommt.
-- Formeln: FELD('…') findet Felder jetzt auch über ihre Beschriftung aus den Feldoptionen, z. B. FELD('mVPM').
+- Tabellenrahmen mit „Höhe an Inhalt“ werden am Ende der Ausgabe exakt an ihre Tabelle angepasst.
+- Seitenfluss: „Nicht vom vorherigen trennen“ verbindet nicht mehr ganze Produktgruppen, wenn der Kopf ab der zweiten Variationsgruppe entfällt; zu lange Ketten werden nicht mehr auf die nächste Seite verschoben.
+- Suchen und Ersetzen: regulärer Ausdruck mit „^“ funktioniert (Artwechsel liest den Text nicht mehr als Sonderzeichen; „^“ gilt an jedem Absatzanfang).
