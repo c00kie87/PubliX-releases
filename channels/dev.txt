@@ -1,22 +1,26 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.176
+version: 0.8.177
 date: 2026-12-11
 host: 21 22
-commit: 0aba3389346968acebb7a7a1d31ec8261fe36844
-mac.version: 0.8.176
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-mac.zip
-mac.sha512: 2f743e861f2ca3462b8613d0d53a88a9b4df692b8161c54edf474db47e7b67a7b1c9c3ea08846fa393fad9d6f5807dfef0f9794bae13a3dc5f565d439f4f936c
-win.version: 0.8.176
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-win.zip
-win.sha512: aa571963d18dccc56f104b51154b179646c5eaf3aa26b01bb60d7037c6219ecab69245a3ac74be0291e09cae40b1ac92764c2b41fe5261acef0eed3edee7ae01
-mac.22.version: 0.8.176
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-mac-id22.zip
-mac.22.sha512: 1463d332959062dd3ca5aaceda93f8226f5dfbc63c4cfcd20e598d11c204e16480156b9f12f8a4948102ae533da295dbc5d18dbac2a3a76c7150671b5da28645
-win.22.version: 0.8.176
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-win-id22.zip
-win.22.sha512: d59cc354f2d1d8ee4d7d8088f74970a55afaac2be92c174cc1fdebe241705231ac2c21bbcf8a37db265c951b6a4891736a9f1d7b5f6b44b49dcb3274ed13de17
+commit: b553d5cc9aebec311d5168e72f1ec0e1ef060c30
+mac.version: 0.8.177
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-mac.zip
+mac.sha512: 899a1c8babd05d19670d3fb73df50bc3605512e5d76080f0d61f3bf6a708b6d496c099ad63c99a2ec4bd8faf6d4e60efad3cc61b0e0f0690eb50b5b5a339cdb3
+win.version: 0.8.177
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-win.zip
+win.sha512: d9b4b0c2962d4c0dff8f49ed172c5f773039e44a7c6c114f80cd883df2c2a719c12accc87a00c59c0dff9acb0eabfb9ccb0716444b41a0d06ebcb464eaf7da0f
+mac.22.version: 0.8.177
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-mac-id22.zip
+mac.22.sha512: a29c9a1f70ebc567ddaa73a4e734d25f675ac7542446d18d95e68f815156596586704649d5a627e07cac9e9c48e9d8c0ddd8321ec7bebb0d573371281642ffec
+win.22.version: 0.8.177
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.177/publix-0.8.177-win-id22.zip
+win.22.sha512: 15024cf8274853694742969bcebf1d082bd9ad24528265b0adbd1462ba285fd46feb1fca67eed537a06edc5fa4c330a13ceb9853f150e56ce2241a2cb92e1b54
 notes:
-- Produkt ersetzen: erfasst das ganze Produkt (Kopf, Tabelle, Teile vor/nach einem Seitenumbruch), egal welcher Rahmen markiert ist; Neuumbruch ab der ersten Seite des Produkts.
-- Template-Bibliothek: Template des markierten Produkts türkis umrandet; Rechtsklick auf ein Template › „Markiertes Produkt mit diesem Template neu aufbauen …“.
-- Datenquelle: Suchfeld und Feldfilter werden laufend mit der aktiven Suche abgeglichen – eine gelöschte Suche bleibt nicht mehr hängen.
+- Neu: Zusatzfelder mit Formeln (Art „Formel“) – Bedingungen (WENN … DANN … SONST), Rechnen, Text- und Gruppenfunktionen mit deutschen Namen, z. B. WENN FELD('mVPM') <> '' DANN 'Stk.'. „Einfügen“ bietet alle Funktionen und Felder an; die Vorschau zeigt Schreibfehler. Glossar in der Anleitung.
+- Korrektur: Wechsel zwischen Feldoptionen und Zusatzfeldoptionen erst beim Loslassen der Maus, danach reagieren Klappmenüs wieder zuverlässig.
+- Korrektur: Abgleich von Suchfeld und Feldfilter kann nicht mehr dauerhaft wiederholt werden.
+- Protokoll: Löschen eines Zusatzfeldes mit Dauer.
+- Schneller: Laden der Datenquelle (nach Feldoptionen OK, Zusatzfeld speichern oder löschen, Start) – reguläre Ausdrücke in „Suchen und Ersetzen“ werden nur noch einmal übersetzt, der Suchindex entsteht erst bei der ersten Suche.
+- Korrektur: Die Bibliothek markiert je Rahmen nur noch das Template, aus dem er stammt (auch bei Duplikaten in einem anderen Produkt).
+- Korrektur: Kein falsches „!“ mehr am zweiten Piktogramm – Bildzeichen, Datenquelle und Abgleich vergleichen mit dem Feld, aus dem das Bild tatsächlich geladen wurde.
