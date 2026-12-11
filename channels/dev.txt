@@ -1,20 +1,22 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.175
+version: 0.8.176
 date: 2026-12-11
 host: 21 22
-commit: 84bb21b4ffd1c71fda94bf354a569e1c3dd7042b
-mac.version: 0.8.175
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.175/publix-0.8.175-mac.zip
-mac.sha512: b47bdf752309b292ff5568cb4c8de92b7f1c09d4698777f922402a0bbfaa155c9cc687b0aa978dc08353af9e5bc1cf601b3644385945eeae87ff7f269b92a9c9
-win.version: 0.8.175
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.175/publix-0.8.175-win.zip
-win.sha512: ffbc760ade13b889f829cd9c5192475cb13fa07df5eabfb5d7147f059ba5b335085d4759d8c13f97c59439b395b3ce96750ebcad05972389e59da79b7da7f02c
-mac.22.version: 0.8.175
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.175/publix-0.8.175-mac-id22.zip
-mac.22.sha512: 962b2469f51b4184b6b24e954e4443cfd079ac54884cbef8e558238f1a0e67355b89f9ccab76068d6630ce94e4a97f1aa5903bbe7a77f8a0a68e1fc7709c7625
-win.22.version: 0.8.175
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.175/publix-0.8.175-win-id22.zip
-win.22.sha512: 0f35c38f7d34ce67ded829ef2056b890b00be40f92a7f7a5f1c4c8d17e328abc8bfa37595f86d79673c043d55ee671991595e0278dc1783ac37b908f079f67ce
+commit: 0aba3389346968acebb7a7a1d31ec8261fe36844
+mac.version: 0.8.176
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-mac.zip
+mac.sha512: 2f743e861f2ca3462b8613d0d53a88a9b4df692b8161c54edf474db47e7b67a7b1c9c3ea08846fa393fad9d6f5807dfef0f9794bae13a3dc5f565d439f4f936c
+win.version: 0.8.176
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-win.zip
+win.sha512: aa571963d18dccc56f104b51154b179646c5eaf3aa26b01bb60d7037c6219ecab69245a3ac74be0291e09cae40b1ac92764c2b41fe5261acef0eed3edee7ae01
+mac.22.version: 0.8.176
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-mac-id22.zip
+mac.22.sha512: 1463d332959062dd3ca5aaceda93f8226f5dfbc63c4cfcd20e598d11c204e16480156b9f12f8a4948102ae533da295dbc5d18dbac2a3a76c7150671b5da28645
+win.22.version: 0.8.176
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.176/publix-0.8.176-win-id22.zip
+win.22.sha512: d59cc354f2d1d8ee4d7d8088f74970a55afaac2be92c174cc1fdebe241705231ac2c21bbcf8a37db265c951b6a4891736a9f1d7b5f6b44b49dcb3274ed13de17
 notes:
-- Datenquelle: Gruppenzeilen (Kataloggruppierung) wenden Suchen und Ersetzen an – z. B. entfällt „P_“ auch dort. Die Gruppierung selbst bleibt am Quellwert.
+- Produkt ersetzen: erfasst das ganze Produkt (Kopf, Tabelle, Teile vor/nach einem Seitenumbruch), egal welcher Rahmen markiert ist; Neuumbruch ab der ersten Seite des Produkts.
+- Template-Bibliothek: Template des markierten Produkts türkis umrandet; Rechtsklick auf ein Template › „Markiertes Produkt mit diesem Template neu aufbauen …“.
+- Datenquelle: Suchfeld und Feldfilter werden laufend mit der aktiven Suche abgeglichen – eine gelöschte Suche bleibt nicht mehr hängen.
