@@ -1,21 +1,23 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.181
-date: 2026-12-11
+version: 0.8.182
+date: 2026-12-14
 host: 21 22
-commit: 96072558c125e5e9f50e67f837db7c89d3c2a8b3
-mac.version: 0.8.181
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-mac.zip
-mac.sha512: 0498e255d34d3909a49d7f2184b15160ae1408cc1b8a262b80be68bfade36b98b9f047b785fe05813e27df3c0ac9bb32fd43d6b7914cf61193336f2a7b7fc800
-win.version: 0.8.181
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-win.zip
-win.sha512: 554cb156632d5cc5e03bb1be22a27d7a5fe97de2aa903adb92bce9809a4b16fe9a4e014e9f79dba0b6373a76f69ddca1b1225a7bc2314cef4b9702333eefe228
-mac.22.version: 0.8.181
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-mac-id22.zip
-mac.22.sha512: 8e3dd99177ca735fa185ce7a14fcaf64172124365e2f4d89152f744f77215078db776a90a8f9cb9ba0b584362763a1ed6abc9705bb6610ba51e4b624d108ccc1
-win.22.version: 0.8.181
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.181/publix-0.8.181-win-id22.zip
-win.22.sha512: 2b33bbe49e0c6f45e8ff022033a4b2742ec84046c007d44d618ef7a17857f5f9c61bba6035d6008db929b45633a42f2f84ea8c7f73ca921553d1c2797ce3ce7a
+commit: 0854dc171cfb56020a67b4a0b67a37985e9091f6
+mac.version: 0.8.182
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.182/publix-0.8.182-mac.zip
+mac.sha512: de1a06cc4bff7138150f9da006c6a66e0a731e66374bafc1e6503c64e2d7f968be064ae883ada63db0cc68ff2d284c913476cdec0217259f63124cc49fbfa1b2
+win.version: 0.8.182
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.182/publix-0.8.182-win.zip
+win.sha512: 0f0b0f106f9ebba6e0a89e6f6c57e3d18f7ab7d016cc6c2c11293a67f2a169cc85f577c351dfd53aa885a9631aff4ac18c98aeb4ebc252ba3413efa5142131cc
+mac.22.version: 0.8.182
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.182/publix-0.8.182-mac-id22.zip
+mac.22.sha512: da68d7965af476c8e8f6a543eccad54486665a1602bc90f01f6591c9a0dee05a1ad6a49b4931990df4ad0bf2b2c8f518d264981fa0e58cca98a795e1f6556a8b
+win.22.version: 0.8.182
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.182/publix-0.8.182-win-id22.zip
+win.22.sha512: 0bc5d6a12e4f1926f0519024364fe27e6c0e5616e93fb71c3e5018f4083fba98c4b61316596410f50f0988d8ae976f3e2ff928ef7200bd9226a56ae87eed7a1d
 notes:
-- Protokoll: die ersten fehlenden Bilder einer Ausgabe stehen mit Wert und Grund im Diagnoseprotokoll (kein Bildordner, Ordner nicht erreichbar oder Datei nicht vorhanden, mit dem gesuchten Ordner).
-signature: d55212c2299f8bdb59948a5ffed5e0daf3d40a8190719d5dbcbec8dd9a56f9ac36c579c4729483aa10ea60665afd4dcdb81d9f7c48061d6b72f840db8139bb0e
+- Bildrahmen mit „Höhe und Breite an Inhalt“: das Bild steht wieder im Rahmen, auch wenn der Rahmen an einem rechten Bezugspunkt ausgerichtet wird.
+- Meldungen sind sachlich formuliert, ohne „Was tun?“ und ohne Aufforderungen zur Rückmeldung.
+- Protokoll: leere Bildfelder erscheinen nicht mehr als fehlende Bilder.
+signature: 43e861e7f46fd77f19af69e4dc81e5bb278dd9b9e2b627f964fef1aff70db027925e1ad23e7d4e3aa9c1792aa0d4a838072711721aaea8d01493dbd1d658d803
