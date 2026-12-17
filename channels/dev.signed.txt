@@ -1,21 +1,21 @@
 publix-manifest: 1
 channel: dev
-version: 0.8.183
-date: 2026-12-14
+version: 0.8.184
+date: 2026-12-17
 host: 21 22
-commit: da1e742b31c9e9617c2653ddcc8643238fd007be
-mac.version: 0.8.183
-mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.183/publix-0.8.183-mac.zip
-mac.sha512: 995a36a05b66bcdaa3ff671397a221700a5559a8b8577a2b92fcb835a8b094b5a2bd0ea4de6b43b207c541ca1c0d7dc0e266c6e6de9fd544c29a203e77922aef
-win.version: 0.8.183
-win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.183/publix-0.8.183-win.zip
-win.sha512: 372b565c3b3dcdcde36543601c782f45f6fece8ecfe5c621f8bbfd30147649ffbfbb87cefe71816cc3a763fe6f84d05ef817f44d4a6f17c85b625f3651ed10d2
-mac.22.version: 0.8.183
-mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.183/publix-0.8.183-mac-id22.zip
-mac.22.sha512: aca494bc05196c6d12ec07d9677c57003409d8f3756676c26642507ecd0dd825d78d92917b4a963cdf5f166af35eedc33497c96d61f4398ac6d756cbf51f67f5
-win.22.version: 0.8.183
-win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.183/publix-0.8.183-win-id22.zip
-win.22.sha512: 3ab5933da3dd89d9963ca0d1e766a7aedf1aade94178a3d595c2fec930c897bc0f8f96eed977767bcef2474746d4b9e99ce182bbde759a88c79c9c6bf082245e
+commit: 04f9614bdce72a058f7005bb63111ebceaf32481
+mac.version: 0.8.184
+mac.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.184/publix-0.8.184-mac.zip
+mac.sha512: e6dddb8a643b375b09fad21c8ed0674876b1e706cec31006c84d2865dabcc7b00d074a04713157457ee91b5470c8e7b55a8e23eac775b87e38578b44992ed3c1
+win.version: 0.8.184
+win.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.184/publix-0.8.184-win.zip
+win.sha512: acf55d6157370d9369f5a04bd19df22c4a56a33005a451911829c1bac8e098df012e74327a33f0f5c099b6b7a368952f7ca964ef3d233f098d2cab53259b3e1b
+mac.22.version: 0.8.184
+mac.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.184/publix-0.8.184-mac-id22.zip
+mac.22.sha512: 27490918bb89e8fe7565880a44411fca576b9f7595a94430328a299f567a6e8069a5c9ad44b930a4a41f97cce80b0e8e738c9c6908cc9a0c14709627adbb2ffe
+win.22.version: 0.8.184
+win.22.url: https://github.com/c00kie87/publix-releases/releases/download/v0.8.184/publix-0.8.184-win-id22.zip
+win.22.sha512: dc49ae31d7e0b849123a7aace2c82b4aa87025bff466a834b4717f47aa6cca196347285ed4a5b722ae88ad4848aa0ffbafd3dd2f831e4fe57444907f2b510188
 notes:
-- Fremde Dokumente ohne PubliX-Ausgabe zeigen keine grauen Leisten und Statuszeichen mehr, auch nicht an Rahmen mit Beschriftungen des Altsystems.
-signature: 4c1e22cc1f7f802da3e4ac32f600b9476c853614ce50c524b68b6f0a5e3d9c3b6a9164e4be8a41cccae33ba635dfa2668154a3bf62761b07574994cb1c62010f
+- Das Protokoll nennt bei der Ausgabe jeden Schritt des Seitenwechsels mit Zeit (Eingrenzung eines Hängers nach dem Seitenabschluss).
+signature: 06b31f017b6489d1fb3609971ac08d9cc23d9ad52b471ec6898d6cf9f697821ec44a64a036e1e96fe028ca4c799ace6ce37db96c9091a0d338d6f43f375c1700
